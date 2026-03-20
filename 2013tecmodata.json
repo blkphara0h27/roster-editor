@@ -1,0 +1,1495 @@
+#  -> Double click on a team or player to bring up the All new Player/Team editing GUI.
+#  -> Select (Show Colors) menu Item (under view Menu) to enable listing of team colors.
+#  -> Double Click on a 'COLORS' line to edit team COLORS.
+# Key
+# TEAM:
+#  name, SimData  0x<offense><defense><offense preference>
+#  Offensive pref values 0-3. 
+#     0 = Little more rushing, 1 = Heavy Rushing,
+#     2 = little more passing, 3 = Heavy Passing.
+# credit to Jstout for figuring out 'offense preference'
+# -- Quarterbacks:
+# Position, First name Last name, FaceID, Jersey number, RS, RP, MS, HP, PS, PC, PA, APB, [Sim rush, Sim pass, Sim Pocket].
+# -- Offensive Skill players (non-QB):
+# Position, First name Last name, FaceID, Jersey number, RS, RP, MS, HP, BC, REC, [Sim rush, Sim catch, Sim punt Ret, Sim kick ret].
+# -- Offensive Linemen:
+# Position, First name Last name, FaceID, Jersey number, RS, RP, MS, HP
+# -- Defensive Players:
+# Position, First name Last name, FaceID, Jersey number, RS, RP, MS, HP, PI, QU, [Sim pass rush, Sim coverage].
+# -- Punters and Kickers:
+# Position, First name Last name, FaceID, Jersey number, RS, RP, MS, HP, KA, AKB,[ Sim kicking ability].
+YEAR=ASON
+TEAM = bills SimData=0x960, OFFENSIVE_FORMATION = 2RB_2WR_1TE
+PLAYBOOK R5835, P7437 
+QB1, ryan FITZPATRICK, Face=0x1e, #14, 25, 69, 19, 13, 63, 50, 44, 44 ,[4, 8, 2 ]
+QB2, tarvaris JACKSON, Face=0xca, #7, 25, 69, 19, 13, 31, 44, 31, 25 ,[4, 3, 2 ]
+RB1, fred JACKSON, Face=0x96, #22, 44, 69, 56, 44, 50, 50 ,[10, 6, 8, 7 ]
+RB2, c.j. SPILLER, Face=0x8e, #28, 38, 69, 50, 25, 50, 38 ,[7, 4, 11, 4 ]
+RB3, cory MCINTYRE, Face=0x8e, #38, 38, 69, 19, 81, 50, 19 ,[1, 1, 15, 0 ]
+RB4, tashard CHOICE, Face=0x8f, #20, 38, 69, 31, 31, 50, 25 ,[3, 2, 13, 2 ]
+WR1, steve JOHNSON, Face=0xbe, #13, 38, 69, 56, 13, 50, 56 ,[4, 9, 6, 9 ]
+WR2, donald JONES, Face=0xbe, #19, 38, 69, 31, 13, 50, 44 ,[7, 3, 12, 3 ]
+WR3, david NELSON, Face=0xd0, #86, 38, 69, 38, 13, 50, 56 ,[5, 6, 9, 6 ]
+WR4, brad SMITH, Face=0x97, #16, 38, 69, 38, 13, 50, 19 ,[8, 15, 15, 15 ]
+TE1, scott CHANDLER, Face=0x4f, #84, 25, 69, 31, 44, 50, 44 ,[6, 5, 10, 5 ]
+TE2, lee SMITH, Face=0x6, #85, 25, 69, 31, 63, 50, 25 ,[0, 2, 5, 3 ]
+C, eric WOOD, Face=0x1, #70, 25, 69, 31, 56 
+LG, andy LEVITRE, Face=0x2a, #67, 25, 69, 31, 63 
+RG, kraig URBIK, Face=0x4c, #60, 25, 69, 25, 50 
+LT, cordy GLENN, Face=0x81, #77, 25, 69, 25, 50 
+RT, erik PEARS, Face=0x1f, #79, 25, 69, 31, 56 
+RE, mario WILLIAMS, Face=0x96, #94, 38, 50, 56, 69, 25, 69 ,[44, 3 ]
+NT, kyle WILLIAMS, Face=0x2a, #95, 38, 31, 25, 63, 19, 75 ,[39, 2 ]
+LE, marcell DAREUS, Face=0xce, #99, 25, 38, 44, 56, 19, 56 ,[33, 2 ]
+ROLB, arthur MOATS, Face=0x8f, #52, 25, 31, 44, 44, 19, 50 ,[10, 7 ]
+RILB, kelvin SHEPPARD, Face=0xca, #55, 25, 31, 38, 38, 19, 38 ,[7, 7 ]
+LILB, nick BARNETT, Face=0x87, #50, 38, 44, 56, 63, 38, 63 ,[48, 14 ]
+LOLB, mark ANDERSON, Face=0x8e, #93, 38, 44, 50, 38, 19, 44 ,[33, 7 ]
+RCB, stephon GILMORE, Face=0xab, #27, 38, 44, 56, 38, 44, 44 ,[5, 48 ]
+LCB, aaron WILLIAMS, Face=0xc0, #23, 25, 31, 44, 50, 38, 50 ,[7, 42 ]
+FS, jarius BYRD, Face=0xb3, #31, 38, 50, 63, 56, 63, 56 ,[16, 69 ]
+SS, george WILSON, Face=0xd2, #37, 31, 38, 50, 44, 50, 50 ,[12, 55 ]
+K, rian LINDELL, Face=0x29, #9, 56, 81, 81, 31, 63, 56 ,[9 ]
+P, brian MOORMAN, Face=0x36, #8, 25, 56, 44, 31, 56, 63 ,[7 ]
+KR, WR4
+PR, WR4
+
+TEAM = dolphins SimData=0x180, OFFENSIVE_FORMATION = 2RB_2WR_1TE
+PLAYBOOK R5334, P3752 
+QB1, ryan TANNEHILL, Face=0x2e, #17, 25, 69, 13, 13, 50, 44, 38, 44 ,[3, 6, 3 ]
+QB2, matt MOORE, Face=0x8, #8, 25, 69, 13, 13, 44, 44, 38, 44 ,[3, 5, 3 ]
+RB1, reggie BUSH, Face=0x8e, #22, 50, 69, 56, 31, 50, 44 ,[10, 5, 9, 6 ]
+RB2, daniel THOMAS, Face=0x97, #33, 38, 69, 38, 25, 38, 25 ,[4, 2, 13, 2 ]
+RB3, jorvorskie LANE, Face=0x9a, #41, 38, 69, 25, 50, 50, 31 ,[2, 3, 12, 3 ]
+RB4, lamar MILLER, Face=0x91, #44, 38, 69, 38, 31, 50, 19 ,[5, 1, 14, 1 ]
+WR1, legedu NAANEE, Face=0xb3, #19, 38, 69, 31, 38, 50, 44 ,[7, 3, 12, 3 ]
+WR2, davone BESS, Face=0xbe, #15, 44, 69, 38, 13, 50, 50 ,[6, 5, 10, 5 ]
+WR3, brian HARTLINE, Face=0x21, #82, 38, 69, 31, 13, 50, 50 ,[6, 4, 11, 4 ]
+WR4, a. ARMSTRONG, Face=0xd1, #87, 38, 69, 31, 13, 50, 44 ,[7, 3, 12, 3 ]
+TE1, anthony FASANO, Face=0x17, #80, 25, 69, 31, 63, 56, 50 ,[5, 7, 8, 7 ]
+TE2, charles CLAY, Face=0x9a, #42, 38, 69, 31, 44, 50, 44 ,[6, 5, 10, 5 ]
+C, mike POUNCEY, Face=0xc2, #51, 25, 69, 25, 50 
+LG, r. INCOGNITO, Face=0x2a, #68, 25, 69, 25, 50 
+RG, john JERRY, Face=0xae, #74, 25, 69, 31, 44 
+LT, jake LONG, Face=0x3a, #77, 25, 69, 38, 69 
+RT, jonathan MARTIN, Face=0x88, #71, 25, 69, 25, 50 
+RE, randy STARKS, Face=0xcd, #94, 31, 31, 50, 63, 19, 69 ,[40, 3 ]
+NT, paul SOLIAI, Face=0xd3, #96, 25, 31, 38, 44, 13, 63 ,[24, 2 ]
+LE, jared ODRICK, Face=0x86, #98, 31, 44, 50, 56, 25, 63 ,[34, 4 ]
+ROLB, cameron WAKE, Face=0x81, #91, 38, 50, 63, 69, 19, 69 ,[54, 8 ]
+RILB, koa MISI, Face=0x3d, #55, 25, 31, 31, 31, 19, 44 ,[3, 8 ]
+LILB, karlos DANSBY, Face=0xca, #58, 31, 44, 50, 63, 31, 69 ,[39, 14 ]
+LOLB, kevin BURNETT, Face=0x95, #56, 25, 38, 44, 56, 19, 50 ,[21, 8 ]
+RCB, richard MARSHALL, Face=0xa4, #31, 38, 44, 56, 44, 50, 56 ,[6, 66 ]
+LCB, sean SMITH, Face=0xbe, #24, 25, 31, 38, 38, 38, 50 ,[5, 50 ]
+FS, reshad JONES, Face=0xb3, #20, 31, 38, 50, 56, 31, 38 ,[16, 41 ]
+SS, chris CLEMONS, Face=0xb3, #30, 25, 31, 44, 44, 38, 38 ,[13, 50 ]
+K, dan CARPENTER, Face=0x49, #5, 56, 81, 81, 31, 56, 50 ,[7 ]
+P, brandon FIELDS, Face=0x26, #2, 25, 56, 44, 25, 50, 50 ,[6 ]
+KR, RB4
+PR, WR2
+
+TEAM = patriots SimData=0xfe3, OFFENSIVE_FORMATION = 1RB_4WR
+PLAYBOOK R5713, P2538 
+QB1, tom BRADY, Face=0x2d, #12, 25, 69, 13, 13, 63, 63, 75, 63 ,[3, 14, 3 ]
+QB2, ryan MALLETT, Face=0x13, #15, 25, 69, 6, 13, 75, 56, 25, 31 ,[1, 5, 3 ]
+RB1, stevan RIDLEY, Face=0x9f, #22, 38, 69, 44, 38, 50, 25 ,[7, 2, 13, 2 ]
+RB2, a. HERNANDEZ, Face=0x2a, #81, 44, 69, 44, 44, 50, 63 ,[7, 8, 6, 9 ]
+RB3, danny WOODHEAD, Face=0x23, #39, 38, 69, 38, 25, 56, 44 ,[4, 5, 10, 5 ]
+RB4, shane VEREEN, Face=0x88, #34, 38, 69, 38, 19, 50, 25 ,[4, 2, 13, 2 ]
+WR1, wes WELKER, Face=0x18, #83, 44, 69, 44, 13, 75, 75 ,[2, 11, 4, 11 ]
+WR2, brandon LLOYD, Face=0xb3, #85, 44, 69, 50, 13, 50, 63 ,[3, 9, 6, 9 ]
+WR3, brandon BOLDEN, Face=0x86, #38, 25, 69, 25, 25, 50, 19 ,[9, 13, 1, 13 ]
+WR4, julian EDELMAN, Face=0x17, #11, 31, 69, 31, 13, 50, 44 ,[7, 3, 12, 3 ]
+TE1, rob GRONKOWSKI, Face=0x1, #87, 38, 69, 50, 63, 81, 75 ,[1, 12, 3, 12 ]
+TE2, greg SALAS, Face=0x2b, #17, 38, 69, 31, 13, 50, 44 ,[6, 4, 11, 4 ]
+C, ryan WENDELL, Face=0x4c, #62, 25, 69, 31, 56 
+LG, logan MANKINS, Face=0x29, #70, 25, 69, 31, 63 
+RG, dan CONNOLLY, Face=0x49, #63, 25, 69, 38, 69 
+LT, nate SOLDER, Face=0x48, #77, 25, 69, 31, 56 
+RT, seabass VOLLMER, Face=0x30, #76, 25, 69, 31, 63 
+RE, chandler JONES, Face=0xce, #95, 31, 44, 50, 56, 19, 75 ,[31, 2 ]
+NT, vince WILFORK, Face=0xce, #75, 38, 31, 31, 63, 31, 75 ,[37, 4 ]
+LE, kyle LOVE, Face=0xbe, #74, 25, 31, 31, 56, 19, 31 ,[31, 2 ]
+ROLB, jerod MAYO, Face=0xb7, #51, 38, 50, 56, 56, 25, 69 ,[45, 10 ]
+RILB, brandon SPIKES, Face=0xcd, #55, 25, 31, 38, 56, 19, 50 ,[12, 8 ]
+LILB, donta HIGHTOWER, Face=0xcd, #54, 31, 38, 44, 56, 19, 50 ,[25, 8 ]
+LOLB, rob NINKOVICH, Face=0x42, #50, 31, 44, 50, 63, 25, 50 ,[35, 10 ]
+RCB, kyle ARRINGTON, Face=0x9c, #24, 38, 44, 56, 56, 63, 44 ,[7, 78 ]
+LCB, devin MCCOURTY, Face=0xc0, #32, 25, 31, 44, 50, 38, 50 ,[7, 47 ]
+FS, steve GREGORY, Face=0x23, #28, 25, 31, 38, 38, 25, 38 ,[10, 31 ]
+SS, pat CHUNG, Face=0x9f, #25, 31, 38, 50, 56, 44, 56 ,[15, 54 ]
+K, s. GOSTKOWSKI, Face=0x6, #3, 56, 81, 81, 31, 63, 56 ,[9 ]
+P, zoltan MESKO, Face=0x26, #14, 25, 56, 44, 31, 44, 44 ,[5 ]
+KR, RB3
+PR, WR4
+
+TEAM = jets SimData=0x272, OFFENSIVE_FORMATION = 2RB_2WR_1TE
+PLAYBOOK R7522, P4382 
+QB1, mark SANCHEZ, Face=0xc, #6, 25, 69, 13, 13, 50, 56, 44, 44 ,[3, 7, 3 ]
+QB2, tim TEBOW, Face=0x52, #15, 31, 69, 38, 38, 31, 44, 25, 31 ,[10, 2, 0 ]
+RB1, shonn GREENE, Face=0x8d, #23, 44, 69, 50, 44, 56, 31 ,[8, 3, 12, 3 ]
+RB2, john CONNER, Face=0x86, #38, 38, 69, 25, 75, 50, 19 ,[2, 1, 14, 1 ]
+RB3, bilal POWELL, Face=0x9b, #29, 38, 69, 38, 31, 50, 31 ,[5, 3, 12, 3 ]
+RB4, j. MCKNIGHT, Face=0xd1, #25, 38, 69, 38, 19, 50, 25 ,[4, 2, 13, 2 ]
+WR1, santonio HOLMES, Face=0x9b, #10, 44, 69, 56, 13, 50, 50 ,[4, 7, 8, 7 ]
+WR2, stephen HILL, Face=0xc0, #84, 38, 69, 50, 13, 50, 25 ,[7, 2, 13, 2 ]
+WR3, jeremy KERLEY, Face=0x9e, #11, 38, 69, 31, 13, 50, 44 ,[7, 3, 12, 3 ]
+WR4, chaz SCHILENS, Face=0xcd, #85, 25, 69, 25, 13, 50, 44 ,[7, 2, 13, 2 ]
+TE1, dustin KELLER, Face=0xd0, #81, 38, 69, 44, 38, 56, 63 ,[3, 9, 6, 9 ]
+TE2, j. CUMBERLAND, Face=0x82, #86, 25, 69, 19, 38, 50, 25 ,[8, 1, 14, 1 ]
+C, nick MANGOLD, Face=0x4e, #74, 25, 69, 38, 75 
+LG, m. SLAUSON, Face=0x3c, #68, 25, 69, 25, 44 
+RG, brandon MOORE, Face=0xb2, #65, 25, 69, 31, 56 
+LT, d. FERGUSON, Face=0x9b, #60, 25, 69, 38, 63 
+RT, austin HOWARD, Face=0xbc, #77, 25, 69, 38, 38 
+RE, quinton COPLES, Face=0xba, #98, 31, 44, 50, 44, 19, 50 ,[20, 2 ]
+NT, sione POUHA, Face=0xbc, #91, 25, 31, 38, 69, 19, 69 ,[38, 2 ]
+LE, m. WILKERSON, Face=0xd0, #96, 25, 31, 44, 56, 19, 38 ,[29, 2 ]
+ROLB, calvin PACE, Face=0xbd, #97, 31, 44, 50, 63, 25, 63 ,[32, 8 ]
+RILB, david HARRIS, Face=0x96, #52, 38, 50, 56, 56, 50, 69 ,[46, 17 ]
+LILB, bart SCOTT, Face=0xa6, #57, 38, 44, 50, 69, 25, 69 ,[40, 8 ]
+LOLB, bryan THOMAS, Face=0xca, #58, 25, 31, 38, 44, 19, 50 ,[8, 6 ]
+RCB, darrelle REVIS, Face=0x8b, #24, 44, 56, 75, 69, 75, 75 ,[8, 76 ]
+LCB, a. CROMARTIE, Face=0xb0, #31, 38, 50, 63, 31, 50, 56 ,[4, 50 ]
+FS, laron LANDRY, Face=0xd0, #30, 31, 38, 50, 63, 44, 63 ,[15, 44 ]
+SS, yeremiah BELL, Face=0x96, #37, 38, 44, 56, 56, 38, 56 ,[14, 38 ]
+K, nick FOLK, Face=0x3f, #2, 56, 81, 81, 31, 56, 63 ,[7 ]
+P, robert MALONE, Face=0x1e, #3, 25, 56, 44, 31, 31, 31 ,[3 ]
+KR, RB4
+PR, WR3
+
+TEAM = bengals SimData=0x382, OFFENSIVE_FORMATION = 2RB_2WR_1TE
+PLAYBOOK R4473, P2144 
+QB1, andy DALTON, Face=0x29, #14, 25, 69, 13, 13, 50, 56, 50, 50 ,[3, 8, 3 ]
+QB2, b. GRADKOWSKI, Face=0x37, #7, 25, 69, 13, 13, 38, 44, 38, 38 ,[3, 5, 3 ]
+RB1, b. green ELLIS, Face=0xbe, #42, 38, 69, 44, 63, 81, 19 ,[8, 1, 14, 1 ]
+RB2, chris PRESSLEY, Face=0x98, #36, 38, 69, 25, 56, 50, 25 ,[2, 2, 13, 2 ]
+RB3, bernard SCOTT, Face=0xbe, #28, 38, 69, 38, 31, 50, 25 ,[5, 2, 13, 2 ]
+RB4, brian LEONARD, Face=0x4f, #40, 38, 69, 31, 56, 50, 38 ,[3, 4, 11, 4 ]
+WR1, a.j. GREEN, Face=0x8f, #18, 44, 69, 50, 13, 50, 75 ,[2, 12, 3, 12 ]
+WR2, brandon TATE, Face=0xa1, #19, 44, 69, 44, 13, 50, 44 ,[6, 5, 10, 5 ]
+WR3, mohamed SANU, Face=0x9c, #12, 38, 69, 31, 13, 50, 56 ,[6, 5, 10, 5 ]
+WR4, armon BINNS, Face=0xa1, #85, 38, 69, 31, 13, 50, 44 ,[7, 3, 12, 3 ]
+TE1, jermaine GRESHAM, Face=0x8f, #84, 25, 69, 38, 50, 50, 56 ,[4, 8, 7, 8 ]
+TE2, donald LEE, Face=0x9a, #86, 25, 69, 25, 38, 50, 31 ,[7, 2, 13, 2 ]
+C, jeff FAINE, Face=0xcb, #64, 25, 69, 25, 50 
+LG, clint BOLING, Face=0x3a, #65, 25, 69, 19, 38 
+RG, kevin ZEITLER, Face=0x3d, #68, 25, 69, 25, 50 
+LT, andrew WHITWORTH, Face=0x3d, #77, 25, 69, 38, 63 
+RT, andre SMITH, Face=0xb9, #71, 25, 69, 25, 50 
+RE, m. JOHNSON, Face=0xcb, #93, 31, 44, 50, 44, 31, 44 ,[25, 4 ]
+NT, domata PEKO, Face=0xbe, #94, 25, 38, 44, 56, 19, 50 ,[36, 2 ]
+LE, carlos DUNLAP, Face=0xd2, #96, 31, 44, 56, 56, 19, 50 ,[36, 2 ]
+ROLB, thomas HOWARD, Face=0xd1, #53, 25, 31, 38, 44, 25, 50 ,[11, 9 ]
+RILB, rey MAUALUGA, Face=0xcc, #58, 25, 38, 44, 56, 25, 50 ,[24, 9 ]
+LILB, geno ATKINS, Face=0xaa, #97, 38, 50, 56, 69, 19, 63 ,[55, 7 ]
+LOLB, manny LAWSON, Face=0xcd, #99, 25, 38, 50, 56, 19, 50 ,[24, 7 ]
+RCB, leon HALL, Face=0x8e, #29, 31, 38, 50, 50, 56, 56 ,[8, 62 ]
+LCB, nate CLEMENTS, Face=0x8b, #22, 31, 38, 50, 56, 38, 56 ,[9, 42 ]
+FS, reggie NELSON, Face=0xb3, #20, 38, 44, 56, 31, 56, 38 ,[10, 62 ]
+SS, taylor MAYS, Face=0xd0, #26, 25, 31, 44, 56, 44, 44 ,[17, 49 ]
+K, mike NUGENT, Face=0x29, #2, 56, 81, 81, 31, 56, 50 ,[7 ]
+P, kevin HUBER, Face=0x3e, #10, 25, 56, 44, 31, 31, 31 ,[3 ]
+KR, WR2
+PR, WR2
+
+TEAM = browns SimData=0x170, OFFENSIVE_FORMATION = 2RB_2WR_1TE
+PLAYBOOK R2115, P6531 
+QB1, brandon WEEDEN, Face=0x1e, #3, 25, 69, 6, 13, 63, 44, 38, 38 ,[1, 7, 3 ]
+QB2, colt MCCOY, Face=0x3, #12, 25, 69, 13, 13, 44, 44, 38, 44 ,[3, 5, 3 ]
+RB1, t. RICHARDSON, Face=0xbe, #33, 44, 69, 50, 38, 50, 31 ,[8, 3, 12, 3 ]
+RB2, owen MARECIC, Face=0x4e, #48, 38, 69, 25, 50, 50, 25 ,[2, 2, 13, 2 ]
+RB3, brandon JACKSON, Face=0x9d, #29, 38, 69, 38, 31, 50, 31 ,[5, 3, 12, 3 ]
+RB4, m. HARDESTY, Face=0x8b, #20, 38, 69, 38, 25, 50, 25 ,[4, 2, 13, 2 ]
+WR1, greg LITTLE, Face=0x89, #15, 38, 69, 44, 13, 50, 50 ,[5, 6, 9, 6 ]
+WR2, m. MASSAQUOI, Face=0x8e, #11, 38, 69, 38, 13, 50, 44 ,[6, 4, 11, 4 ]
+WR3, josh CRIBBS, Face=0xbe, #16, 44, 69, 50, 13, 50, 31 ,[7, 3, 12, 3 ]
+WR4, josh GORDON, Face=0x99, #13, 38, 69, 38, 13, 50, 38 ,[7, 2, 13, 2 ]
+TE1, ben WATSON, Face=0xc0, #82, 25, 69, 38, 44, 50, 44 ,[5, 6, 9, 6 ]
+TE2, jordan CAMERON, Face=0x49, #84, 31, 69, 38, 31, 50, 38 ,[6, 4, 11, 4 ]
+C, alex MACK, Face=0x2a, #55, 25, 69, 31, 63 
+LG, jason PINKSTON, Face=0xac, #62, 25, 69, 31, 38 
+RG, shawn LAUVAO, Face=0x8d, #66, 25, 69, 19, 44 
+LT, joe THOMAS, Face=0x3a, #73, 25, 69, 38, 69 
+RT, mitch SCHWARTZ, Face=0x4, #72, 25, 69, 25, 50 
+RE, frostee RUCKER, Face=0x8e, #92, 25, 31, 38, 50, 19, 19 ,[30, 2 ]
+NT, ahtyba RUBIN, Face=0x98, #71, 38, 44, 50, 63, 19, 69 ,[42, 2 ]
+LE, billy WINN, Face=0xc8, #79, 25, 31, 31, 44, 19, 50 ,[25, 2 ]
+ROLB, scott FUJITA, Face=0x23, #99, 25, 38, 44, 44, 19, 50 ,[17, 7 ]
+RILB, dqwell JACKSON, Face=0x96, #52, 38, 50, 56, 69, 31, 63 ,[57, 12 ]
+LILB, kaluka MAIAVA, Face=0x9b, #56, 25, 31, 38, 44, 19, 50 ,[10, 7 ]
+LOLB, jabaal SHEARD, Face=0xbe, #97, 31, 44, 50, 63, 19, 50 ,[38, 7 ]
+RCB, sheldon BROWN, Face=0xcd, #24, 38, 44, 56, 38, 44, 50 ,[6, 50 ]
+LCB, joe HADEN, Face=0xb8, #23, 38, 50, 63, 56, 69, 63 ,[8, 78 ]
+FS, eric HAGG, Face=0xcd, #27, 25, 31, 38, 31, 38, 38 ,[9, 43 ]
+SS, t.j. WARD, Face=0xd0, #43, 38, 44, 56, 44, 38, 56 ,[13, 43 ]
+K, phil DAWSON, Face=0x4, #4, 56, 81, 81, 31, 56, 25 ,[7 ]
+P, reggie HODGES, Face=0xab, #2, 25, 56, 44, 31, 69, 69 ,[10 ]
+KR, WR3
+PR, WR3
+
+TEAM = ravens SimData=0x8d0, OFFENSIVE_FORMATION = 2RB_2WR_1TE
+PLAYBOOK R8166, P8673 
+QB1, joe FLACCO, Face=0x17, #5, 25, 69, 13, 13, 81, 56, 50, 63 ,[3, 11, 3 ]
+QB2, tyrod TAYLOR, Face=0xa3, #2, 25, 69, 25, 13, 25, 31, 25, 25 ,[6, 1, 2 ]
+RB1, vonta LEACH, Face=0xcd, #44, 44, 69, 31, 94, 50, 44 ,[5, 5, 10, 5 ]
+RB2, ray RICE, Face=0xc0, #27, 38, 69, 63, 50, 75, 63 ,[12, 8, 6, 9 ]
+RB3, bernard PIERCE, Face=0x9a, #30, 44, 69, 38, 25, 50, 25 ,[4, 2, 13, 2 ]
+RB4, bobby RAINEY, Face=0x9a, #34, 38, 69, 31, 38, 50, 19 ,[3, 1, 14, 1 ]
+WR1, anquan BOLDIN, Face=0x86, #81, 38, 69, 44, 13, 50, 63 ,[4, 8, 7, 8 ]
+WR2, torrey SMITH, Face=0x9e, #82, 44, 69, 63, 13, 50, 44 ,[4, 7, 8, 7 ]
+WR3, jacoby JONES, Face=0xc0, #12, 44, 69, 56, 13, 50, 25 ,[7, 3, 12, 3 ]
+WR4, tandon DOSS, Face=0x9f, #17, 44, 69, 25, 13, 50, 50 ,[7, 3, 12, 3 ]
+TE1, ed DICKSON, Face=0xcb, #84, 25, 69, 31, 50, 50, 50 ,[5, 6, 9, 6 ]
+TE2, dennis PITTA, Face=0x21, #88, 25, 69, 38, 50, 50, 38 ,[6, 5, 10, 5 ]
+C, matt BIRK, Face=0xf, #77, 25, 69, 25, 63 
+LG, bobbie WILLIAMS, Face=0xb7, #63, 25, 69, 31, 56 
+RG, marshal YANDA, Face=0x32, #73, 25, 69, 38, 81 
+LT, b. MCKINNIE, Face=0xc8, #78, 25, 69, 19, 50 
+RT, michael OHER, Face=0xcd, #74, 25, 69, 25, 50 
+RE, haloti NGATA, Face=0x49, #92, 38, 50, 56, 75, 19, 81 ,[42, 2 ]
+NT, terrence CODY, Face=0xbe, #62, 25, 31, 19, 56, 19, 44 ,[29, 2 ]
+LE, pernell MCPHEE, Face=0xca, #90, 38, 44, 50, 63, 19, 63 ,[34, 2 ]
+ROLB, paul KRUEGER, Face=0x4e, #99, 25, 38, 44, 56, 19, 75 ,[18, 6 ]
+RILB, jameel MCCLAIN, Face=0xc9, #53, 31, 31, 44, 56, 25, 50 ,[19, 8 ]
+LILB, ray LEWIS, Face=0xcd, #52, 38, 50, 56, 75, 31, 81 ,[48, 10 ]
+LOLB, courtney UPSHAW, Face=0x96, #91, 31, 44, 44, 50, 25, 50 ,[26, 8 ]
+RCB, jimmy SMITH, Face=0xc3, #22, 31, 38, 50, 38, 44, 50 ,[5, 43 ]
+LCB, lardarius WEBB, Face=0xcd, #21, 44, 56, 69, 50, 63, 56 ,[6, 62 ]
+FS, ed REED, Face=0xcd, #20, 38, 50, 63, 63, 69, 75 ,[15, 68 ]
+SS, bernard POLLARD, Face=0x98, #31, 38, 44, 56, 56, 44, 50 ,[14, 43 ]
+K, justin TUCKER, Face=0x20, #6, 56, 81, 81, 31, 50, 50 ,[6 ]
+P, sam KOCH, Face=0x29, #4, 25, 56, 44, 31, 75, 75 ,[11 ]
+KR, WR3
+PR, WR3
+
+TEAM = steelers SimData=0x9f2, OFFENSIVE_FORMATION = 2RB_2WR_1TE
+PLAYBOOK R2155, P2538 
+QB1, b. ROETHLISBRGER, Face=0x49, #7, 25, 69, 19, 13, 69, 63, 69, 75 ,[4, 14, 2 ]
+QB2, byron LEFTWICH, Face=0x93, #4, 25, 69, 6, 13, 63, 38, 31, 25 ,[1, 5, 3 ]
+RB1, r. MENDENHALL, Face=0x86, #34, 38, 69, 44, 56, 81, 25 ,[7, 2, 13, 2 ]
+RB2, isaac REDMAN, Face=0xca, #33, 38, 69, 38, 25, 50, 31 ,[4, 3, 12, 3 ]
+RB3, jonathan DWYER, Face=0xd1, #27, 38, 69, 38, 38, 50, 19 ,[5, 1, 14, 1 ]
+RB4, chris RAINEY, Face=0xb7, #22, 38, 69, 38, 19, 31, 38 ,[4, 4, 11, 4 ]
+WR1, mike WALLACE, Face=0xd0, #17, 44, 69, 63, 13, 69, 75 ,[1, 13, 2, 13 ]
+WR2, antonio BROWN, Face=0x8e, #84, 44, 69, 56, 13, 75, 56 ,[4, 9, 6, 9 ]
+WR3, e. SANDERS, Face=0x93, #88, 25, 69, 38, 13, 50, 44 ,[6, 3, 12, 3 ]
+WR4, j. COTCHERY, Face=0x95, #89, 38, 69, 31, 13, 50, 50 ,[6, 4, 11, 4 ]
+TE1, heath MILLER, Face=0x3a, #83, 25, 69, 31, 69, 81, 63 ,[3, 9, 6, 9 ]
+TE2, leonard POPE, Face=0xc0, #45, 25, 69, 19, 31, 50, 31 ,[8, 1, 14, 1 ]
+C, maurkice POUNCEY, Face=0xb9, #53, 25, 69, 31, 69 
+LG, willie COLON, Face=0xae, #74, 25, 69, 31, 56 
+RG, ramon FOSTER, Face=0xb9, #73, 25, 69, 25, 44 
+LT, max STARKS, Face=0x85, #78, 25, 69, 31, 44 
+RT, marcus GILBERT, Face=0xae, #77, 25, 69, 31, 50 
+RE, brett KEISEL, Face=0x2, #99, 31, 44, 50, 69, 25, 75 ,[36, 3 ]
+NT, casey HAMPTON, Face=0xc8, #98, 38, 31, 38, 63, 38, 75 ,[32, 5 ]
+LE, ziggy HOOD, Face=0xd0, #96, 25, 31, 38, 44, 19, 75 ,[19, 2 ]
+ROLB, james HARRISON, Face=0x93, #92, 38, 50, 56, 75, 19, 81 ,[43, 7 ]
+RILB, lawrence TIMMONS, Face=0xce, #94, 31, 44, 50, 63, 31, 63 ,[31, 11 ]
+LILB, larry FOOTE, Face=0xd3, #50, 25, 38, 44, 50, 19, 63 ,[15, 7 ]
+LOLB, lamarr WOODLEY, Face=0xb0, #56, 38, 50, 56, 63, 25, 69 ,[41, 9 ]
+RCB, keenan LEWIS, Face=0x9b, #23, 25, 31, 38, 44, 38, 38 ,[5, 41 ]
+LCB, ike TAYLOR, Face=0xd2, #24, 31, 38, 50, 56, 44, 56 ,[6, 48 ]
+FS, ryan CLARK, Face=0x8e, #25, 38, 44, 56, 56, 44, 50 ,[13, 48 ]
+SS, troy POLAMALU, Face=0xb3, #43, 44, 56, 75, 69, 69, 75 ,[16, 75 ]
+K, shaun SUISHAM, Face=0x3, #6, 56, 81, 81, 31, 31, 44 ,[3 ]
+P, drew BUTLER, Face=0x21, #9, 25, 56, 44, 31, 38, 38 ,[4 ]
+KR, RB4
+PR, RB4
+
+TEAM = colts SimData=0x452, OFFENSIVE_FORMATION = 1RB_3WR_1TE
+PLAYBOOK R5713, P2436 
+QB1, andrew LUCK, Face=0x20, #12, 25, 69, 13, 13, 56, 69, 56, 63 ,[3, 10, 3 ]
+QB2, drew STANTON, Face=0x1a, #5, 25, 69, 13, 13, 44, 38, 25, 25 ,[3, 3, 3 ]
+RB1, donald BROWN, Face=0xd0, #31, 38, 69, 44, 25, 50, 25 ,[6, 2, 13, 2 ]
+RB2, dwayne ALLEN, Face=0xad, #83, 25, 69, 31, 50, 63, 44 ,[3, 5, 10, 5 ]
+RB3, delone CARTER, Face=0x9f, #34, 38, 69, 31, 31, 50, 19 ,[3, 1, 14, 1 ]
+RB4, mewelde MOORE, Face=0xd1, #26, 38, 69, 31, 38, 50, 44 ,[3, 5, 10, 5 ]
+WR1, reggie WAYNE, Face=0xcd, #87, 44, 69, 50, 13, 75, 69 ,[3, 10, 5, 10 ]
+WR2, austin COLLIE, Face=0xa, #17, 38, 69, 31, 13, 50, 56 ,[6, 5, 10, 5 ]
+WR3, vick BALLARD, Face=0x86, #33, 38, 69, 38, 44, 50, 25 ,[8, 0, 15, 0 ]
+WR4, donnie AVERY, Face=0x9a, #11, 25, 69, 38, 13, 50, 38 ,[7, 2, 13, 2 ]
+TE1, coby FLEENER, Face=0x4a, #80, 38, 69, 38, 44, 50, 44 ,[5, 6, 9, 6 ]
+TE2, t.y. HILTON, Face=0xa9, #13, 44, 69, 44, 13, 50, 25 ,[7, 2, 13, 2 ]
+C, samson SATELE, Face=0x5, #64, 25, 69, 25, 56 
+LG, joe REITZ, Face=0x29, #76, 25, 69, 19, 44 
+RG, mike MCGLYNN, Face=0x32, #75, 25, 69, 25, 38 
+LT, a. CASTONZO, Face=0x38, #74, 25, 69, 25, 50 
+RT, w. JUSTICE, Face=0xc0, #69, 25, 69, 31, 44 
+RE, drake NEVIS, Face=0x87, #94, 25, 31, 31, 44, 13, 75 ,[25, 2 ]
+NT, a. JOHNSON, Face=0xb3, #99, 25, 31, 25, 38, 19, 31 ,[20, 3 ]
+LE, cory REDDING, Face=0xca, #90, 31, 44, 50, 63, 19, 63 ,[43, 3 ]
+ROLB, dwight FREENEY, Face=0x87, #93, 38, 50, 56, 38, 13, 75 ,[42, 6 ]
+RILB, kavell CONNER, Face=0xca, #53, 25, 31, 38, 38, 19, 31 ,[8, 8 ]
+LILB, pat ANGERER, Face=0x21, #51, 31, 44, 44, 50, 25, 50 ,[33, 11 ]
+LOLB, robert MATHIS, Face=0x90, #98, 31, 44, 50, 56, 19, 75 ,[36, 8 ]
+RCB, jerraud POWERS, Face=0xb3, #25, 25, 38, 44, 44, 38, 50 ,[7, 48 ]
+LCB, vontae DAVIS, Face=0xa4, #23, 31, 38, 50, 44, 50, 56 ,[7, 64 ]
+FS, antoine BETHEA, Face=0xbc, #41, 38, 50, 63, 63, 44, 63 ,[19, 56 ]
+SS, t. ZBIKOWSKI, Face=0x16, #28, 31, 38, 50, 50, 38, 44 ,[15, 48 ]
+K, adam VINATIERI, Face=0x21, #4, 56, 81, 81, 31, 63, 50 ,[9 ]
+P, pat MCAFEE, Face=0x3f, #1, 25, 56, 44, 31, 44, 44 ,[5 ]
+KR, TE2
+PR, TE2
+
+TEAM = texans SimData=0x8b1, OFFENSIVE_FORMATION = 2RB_2WR_1TE
+PLAYBOOK R2134, P3358 
+QB1, matt SCHAUB, Face=0x29, #8, 25, 69, 13, 13, 50, 63, 63, 56 ,[3, 11, 3 ]
+QB2, t.j. YATES, Face=0x1f, #13, 25, 69, 13, 13, 31, 38, 44, 44 ,[3, 5, 3 ]
+RB1, arian FOSTER, Face=0xcd, #23, 44, 69, 63, 38, 50, 50 ,[12, 6, 8, 7 ]
+RB2, james CASEY, Face=0x2e, #86, 25, 69, 38, 25, 50, 38 ,[4, 4, 11, 4 ]
+RB3, ben TATE, Face=0x9c, #44, 38, 69, 50, 44, 38, 25 ,[8, 2, 13, 2 ]
+RB4, justin FORSETT, Face=0xd2, #28, 38, 69, 31, 25, 50, 25 ,[2, 2, 13, 2 ]
+WR1, andre JOHNSON, Face=0xc0, #80, 44, 69, 56, 13, 50, 75 ,[1, 12, 3, 12 ]
+WR2, kevin WALTER, Face=0x22, #83, 38, 69, 38, 13, 50, 56 ,[5, 6, 9, 6 ]
+WR3, keshawn MARTIN, Face=0xc0, #82, 44, 69, 44, 13, 50, 31 ,[7, 2, 13, 2 ]
+WR4, lestar JEAN, Face=0xb0, #18, 38, 69, 38, 13, 50, 31 ,[8, 1, 14, 1 ]
+TE1, owen DANIELS, Face=0x21, #81, 25, 69, 38, 56, 56, 63 ,[3, 9, 6, 9 ]
+TE2, garrett GRAHAM, Face=0x33, #88, 25, 69, 38, 38, 50, 38 ,[6, 4, 11, 4 ]
+C, chris MYERS, Face=0x3f, #55, 25, 69, 44, 75 
+LG, wade SMITH, Face=0x8d, #74, 25, 69, 31, 50 
+RG, antoine CALDWELL, Face=0xa6, #62, 25, 31, 25, 44 
+LT, duane BROWN, Face=0xaf, #76, 25, 69, 31, 63 
+RT, derek NEWTON, Face=0xb7, #75, 25, 69, 31, 44 
+RE, antonio SMITH, Face=0x98, #94, 38, 38, 44, 63, 19, 63 ,[34, 2 ]
+NT, shaun CODY, Face=0x49, #95, 25, 31, 31, 44, 19, 38 ,[20, 2 ]
+LE, j.j. WATT, Face=0x48, #99, 31, 44, 50, 63, 25, 69 ,[34, 3 ]
+ROLB, brooks REED, Face=0x23, #58, 31, 44, 50, 63, 25, 69 ,[32, 10 ]
+RILB, bradie JAMES, Face=0xcb, #53, 25, 38, 44, 44, 19, 50 ,[14, 7 ]
+LILB, brian CUSHING, Face=0x23, #56, 44, 56, 63, 69, 31, 69 ,[57, 12 ]
+LOLB, connor BARWIN, Face=0x1a, #98, 38, 44, 50, 56, 19, 50 ,[34, 7 ]
+RCB, j. JOSEPH, Face=0xd2, #24, 38, 50, 63, 31, 63, 63 ,[4, 73 ]
+LCB, kareem JACKSON, Face=0x96, #25, 31, 38, 50, 44, 38, 38 ,[5, 44 ]
+FS, danieal MANNING, Face=0xd2, #38, 31, 38, 50, 38, 44, 50 ,[9, 51 ]
+SS, glover QUIN, Face=0x8e, #29, 38, 44, 56, 44, 38, 50 ,[11, 44 ]
+K, shayne GRAHAM, Face=0x4f, #17, 56, 81, 81, 31, 44, 44 ,[5 ]
+P, donnie JONES, Face=0x3a, #5, 25, 56, 44, 31, 56, 63 ,[7 ]
+KR, WR3
+PR, WR3
+
+TEAM = jaguars SimData=0x460, OFFENSIVE_FORMATION = 2RB_2WR_1TE
+PLAYBOOK R8126, P8672 
+QB1, blaine GABBERT, Face=0x34, #11, 25, 69, 13, 13, 50, 38, 31, 31 ,[3, 4, 3 ]
+QB2, chad HENNE, Face=0x3f, #7, 25, 69, 13, 13, 38, 44, 38, 44 ,[3, 5, 3 ]
+RB1, m. jones DREW, Face=0xcb, #32, 44, 69, 63, 88, 50, 44 ,[13, 5, 9, 6 ]
+RB2, rashad JENNINGS, Face=0x8b, #23, 38, 69, 44, 50, 50, 31 ,[7, 3, 12, 3 ]
+RB3, greg JONES, Face=0xb0, #33, 38, 69, 31, 88, 50, 25 ,[4, 2, 13, 2 ]
+RB4, montell OWENS, Face=0xcf, #24, 38, 69, 31, 38, 50, 25 ,[3, 2, 13, 2 ]
+WR1, justin BLACKMON, Face=0x96, #14, 44, 69, 50, 13, 50, 56 ,[4, 8, 7, 8 ]
+WR2, l. ROBINSON, Face=0xb3, #81, 44, 69, 50, 13, 50, 44 ,[5, 5, 10, 5 ]
+WR3, brian ROBISKIE, Face=0x8e, #18, 44, 69, 31, 13, 50, 44 ,[7, 3, 12, 3 ]
+WR4, mike THOMAS, Face=0x96, #80, 44, 69, 31, 13, 50, 50 ,[6, 4, 11, 4 ]
+TE1, marcedes LEWIS, Face=0xae, #89, 25, 69, 38, 56, 50, 50 ,[4, 7, 8, 7 ]
+TE2, zach POTTER, Face=0x2f, #88, 25, 69, 19, 38, 50, 31 ,[7, 2, 13, 2 ]
+C, brad MEESTER, Face=0x2a, #63, 25, 69, 31, 56 
+LG, eben BRITTON, Face=0x5, #73, 25, 69, 25, 44 
+RG, uche NWANERI, Face=0xbe, #77, 31, 69, 31, 50 
+LT, eugene MONROE, Face=0x99, #75, 25, 69, 31, 63 
+RT, cam BRADFIELD, Face=0xc2, #78, 25, 69, 25, 44 
+RE, t. KNIGHTON, Face=0xcd, #96, 25, 31, 31, 50, 19, 56 ,[29, 2 ]
+NT, tyson ALUALU, Face=0xb9, #93, 25, 31, 19, 38, 19, 50 ,[19, 2 ]
+LE, jeremy MINCEY, Face=0xbb, #94, 38, 44, 50, 56, 31, 56 ,[34, 4 ]
+ROLB, andre BRANCH, Face=0xbe, #90, 31, 38, 44, 44, 13, 50 ,[21, 5 ]
+RILB, russell ALLEN, Face=0x1e, #50, 25, 38, 44, 38, 25, 50 ,[16, 10 ]
+LILB, paul POSLUSZNY, Face=0x4e, #51, 31, 44, 50, 63, 38, 63 ,[41, 15 ]
+LOLB, daryl SMITH, Face=0x98, #52, 38, 50, 63, 63, 31, 69 ,[55, 12 ]
+RCB, derek COX, Face=0x8e, #21, 31, 38, 50, 44, 38, 44 ,[6, 44 ]
+LCB, rashean MATHIS, Face=0xbe, #27, 38, 50, 38, 31, 50, 56 ,[4, 58 ]
+FS, dwight LOWERY, Face=0xca, #25, 31, 38, 50, 44, 44, 44 ,[13, 51 ]
+SS, dawan LANDRY, Face=0xa4, #26, 31, 38, 50, 56, 44, 56 ,[16, 51 ]
+K, josh SCOBEE, Face=0x36, #10, 56, 81, 81, 31, 75, 75 ,[11 ]
+P, bryan ANGER, Face=0xe, #19, 25, 56, 44, 31, 31, 31 ,[3 ]
+KR, WR4
+PR, WR4
+
+TEAM = titans SimData=0x670, OFFENSIVE_FORMATION = 1RB_3WR_1TE
+PLAYBOOK R5123, P7372 
+QB1, jake LOCKER, Face=0x1a, #10, 25, 69, 25, 13, 38, 50, 31, 38 ,[6, 3, 2 ]
+QB2, matt HASSELBECK, Face=0x3f, #8, 25, 69, 6, 13, 50, 50, 50, 50 ,[1, 8, 3 ]
+RB1, chris JOHNSON, Face=0xb3, #28, 38, 69, 56, 19, 69, 44 ,[9, 5, 9, 6 ]
+RB2, kendall WRIGHT, Face=0xab, #13, 44, 69, 44, 13, 50, 44 ,[6, 5, 10, 5 ]
+RB3, javon RINGER, Face=0xd2, #21, 38, 69, 31, 38, 50, 44 ,[3, 5, 10, 5 ]
+RB4, jamie HARPER, Face=0xb7, #23, 38, 69, 25, 31, 50, 25 ,[1, 2, 14, 1 ]
+WR1, kenny BRITT, Face=0xd0, #18, 38, 69, 50, 13, 50, 44 ,[5, 5, 10, 5 ]
+WR2, nate WASHINGTON, Face=0x96, #85, 44, 69, 44, 13, 50, 56 ,[4, 7, 8, 7 ]
+WR3, quinn JOHNSON, Face=0x8b, #45, 38, 69, 25, 56, 50, 19 ,[2, 1, 14, 1 ]
+WR4, lavelle HAWKINS, Face=0x96, #87, 38, 69, 31, 13, 50, 44 ,[7, 3, 12, 3 ]
+TE1, jared COOK, Face=0x96, #89, 25, 69, 44, 50, 44, 63 ,[3, 9, 6, 9 ]
+TE2, craig STEVENS, Face=0x4c, #88, 25, 69, 25, 56, 50, 31 ,[7, 3, 12, 3 ]
+C, kevin MATTHEWS, Face=0x45, #60, 25, 69, 25, 38 
+LG, steve HUTCHINSON, Face=0x49, #73, 25, 69, 31, 63 
+RG, leroy HARRIS, Face=0xa7, #64, 25, 69, 25, 50 
+LT, michael ROOS, Face=0x3e, #71, 25, 69, 38, 56 
+RT, david STEWART, Face=0xc, #76, 25, 69, 38, 69 
+RE, karl KLUG, Face=0x4d, #97, 38, 44, 50, 50, 19, 50 ,[32, 2 ]
+NT, jurrell CASEY, Face=0xce, #99, 25, 31, 25, 63, 25, 50 ,[44, 3 ]
+LE, derrick MORGAN, Face=0xa8, #91, 25, 38, 44, 44, 19, 50 ,[26, 2 ]
+ROLB, k. WIMBLEY, Face=0xd1, #95, 38, 50, 56, 63, 25, 63 ,[57, 10 ]
+RILB, w. WITHERSPOON, Face=0x9b, #92, 25, 38, 44, 44, 25, 50 ,[20, 10 ]
+LILB, colin MCCARTHY, Face=0x27, #52, 31, 31, 44, 44, 19, 50 ,[19, 7 ]
+LOLB, akeem AYERS, Face=0x90, #56, 25, 31, 38, 50, 13, 38 ,[11, 5 ]
+RCB, a. VERNER, Face=0xd1, #20, 31, 38, 50, 38, 44, 63 ,[6, 52 ]
+LCB, jason MCCOURTY, Face=0xd2, #30, 38, 44, 56, 63, 44, 50 ,[10, 52 ]
+FS, michael GRIFFIN, Face=0xbe, #33, 38, 44, 56, 44, 56, 56 ,[14, 66 ]
+SS, jordan BABINEAUX, Face=0xc3, #26, 31, 44, 50, 50, 38, 56 ,[16, 45 ]
+K, rob BIRONAS, Face=0x3f, #2, 56, 81, 81, 31, 69, 75 ,[10 ]
+P, brett KERN, Face=0x22, #6, 25, 56, 44, 31, 31, 31 ,[3 ]
+KR, WR4
+PR, WR4
+
+TEAM = broncos SimData=0x9a2, OFFENSIVE_FORMATION = 2RB_2WR_1TE
+PLAYBOOK R3474, P2258 
+QB1, peyton MANNING, Face=0x20, #18, 25, 69, 6, 13, 69, 69, 75, 63 ,[1, 15, 3 ]
+QB2, brock OSWEILER, Face=0x1, #6, 25, 69, 13, 13, 31, 44, 31, 25 ,[3, 3, 3 ]
+RB1, willis MCGAHEE, Face=0xb0, #23, 44, 69, 50, 75, 50, 25 ,[9, 2, 12, 3 ]
+RB2, jacob TAMME, Face=0x1d, #84, 25, 69, 38, 38, 50, 50 ,[5, 6, 9, 6 ]
+RB3, lance BALL, Face=0xcb, #35, 38, 69, 38, 44, 50, 38 ,[5, 4, 11, 4 ]
+RB4, ronnie HILLMAN, Face=0x8b, #21, 38, 69, 38, 31, 50, 25 ,[5, 2, 13, 2 ]
+WR1, d. THOMAS, Face=0x9b, #88, 44, 69, 50, 13, 50, 63 ,[3, 9, 6, 9 ]
+WR2, eric DECKER, Face=0x21, #87, 38, 69, 38, 13, 50, 69 ,[4, 9, 6, 9 ]
+WR3, knowshon MORENO, Face=0x8e, #27, 38, 69, 38, 25, 50, 31 ,[8, 1, 14, 1 ]
+WR4, brandon STOKLEY, Face=0x1, #14, 38, 69, 25, 13, 50, 50 ,[7, 3, 12, 3 ]
+TE1, joel DREESSEN, Face=0x33, #81, 25, 69, 31, 69, 50, 44 ,[5, 6, 9, 6 ]
+TE2, andre CALDWELL, Face=0xc5, #17, 38, 69, 31, 13, 50, 44 ,[6, 4, 11, 4 ]
+C, j.d. WALTON, Face=0x13, #50, 25, 69, 25, 38 
+LG, zane BEADLES, Face=0xe, #68, 25, 69, 25, 44 
+RG, chris KUPER, Face=0x34, #73, 25, 69, 31, 44 
+LT, ryan CLADY, Face=0x98, #78, 25, 69, 38, 56 
+RT, o. FRANKLIN, Face=0xc1, #74, 25, 69, 25, 50 
+RE, justin BANNAN, Face=0x4c, #97, 25, 31, 19, 50, 13, 63 ,[28, 1 ]
+NT, ty WARREN, Face=0xcd, #94, 25, 31, 38, 38, 25, 50 ,[18, 3 ]
+LE, derek WOLFE, Face=0x4c, #95, 31, 38, 44, 50, 13, 50 ,[28, 1 ]
+ROLB, elvis DUMERVIL, Face=0xd1, #92, 38, 50, 56, 56, 19, 69 ,[45, 7 ]
+RILB, d.j. WILLIAMS, Face=0xcd, #55, 31, 44, 50, 50, 25, 63 ,[32, 9 ]
+LILB, joe MAYS, Face=0x8d, #51, 25, 31, 31, 44, 19, 44 ,[7, 7 ]
+LOLB, von MILLER, Face=0xd2, #58, 44, 56, 63, 69, 19, 63 ,[62, 7 ]
+RCB, tracy PORTER, Face=0x8f, #22, 38, 44, 56, 44, 38, 50 ,[6, 43 ]
+LCB, champ BAILEY, Face=0xc0, #24, 38, 50, 63, 63, 69, 75 ,[9, 77 ]
+FS, rahim MOORE, Face=0x86, #26, 31, 38, 50, 38, 38, 38 ,[11, 43 ]
+SS, mike ADAMS, Face=0xcd, #20, 31, 38, 50, 38, 50, 38 ,[11, 56 ]
+K, matt PRATER, Face=0x3e, #5, 56, 81, 81, 31, 50, 38 ,[6 ]
+P, britton COLQUITT, Face=0x27, #4, 25, 56, 44, 31, 44, 44 ,[5 ]
+KR, TE2
+PR, TE2
+
+TEAM = chiefs SimData=0x581, OFFENSIVE_FORMATION = 2RB_2WR_1TE
+PLAYBOOK R8126, P2672 
+QB1, matt CASSEL, Face=0x29, #7, 25, 69, 13, 13, 44, 50, 44, 44 ,[3, 7, 3 ]
+QB2, brady QUINN, Face=0x8, #9, 25, 69, 13, 13, 38, 38, 38, 31 ,[3, 5, 3 ]
+RB1, peyton HILLIS, Face=0xc, #40, 44, 69, 44, 81, 56, 31 ,[8, 3, 12, 3 ]
+RB2, jamaal CHARLES, Face=0x8f, #25, 38, 69, 56, 25, 50, 38 ,[9, 4, 10, 5 ]
+RB3, d. MCCLUSTER, Face=0xb3, #22, 38, 69, 50, 19, 38, 50 ,[7, 6, 9, 6 ]
+RB4, cyrus GRAY, Face=0x9c, #32, 38, 69, 31, 38, 50, 31 ,[3, 3, 12, 3 ]
+WR1, dwayne BOWE, Face=0xbe, #82, 38, 69, 50, 13, 50, 75 ,[2, 11, 4, 11 ]
+WR2, steve BREASTON, Face=0x8e, #15, 44, 69, 44, 13, 50, 56 ,[4, 7, 8, 7 ]
+WR3, j. BALDWIN, Face=0x8e, #89, 38, 69, 38, 13, 50, 50 ,[6, 5, 10, 5 ]
+WR4, devon WYLIE, Face=0xa4, #83, 44, 69, 44, 13, 50, 13 ,[8, 14, 0, 14 ]
+TE1, kevin BOSS, Face=0x29, #80, 25, 69, 31, 63, 50, 44 ,[6, 4, 11, 4 ]
+TE2, tony MOEAKI, Face=0x30, #81, 25, 69, 38, 50, 50, 50 ,[5, 7, 8, 7 ]
+C, rodney HUDSON, Face=0xa7, #61, 25, 69, 31, 50 
+LG, ryan LILJA, Face=0xc, #65, 25, 69, 31, 50 
+RG, jon ASAMOAH, Face=0xb9, #73, 25, 69, 38, 50 
+LT, branden ALBERT, Face=0x98, #76, 25, 69, 44, 56 
+RT, eric WINSTON, Face=0x1e, #74, 25, 69, 38, 69 
+RE, glenn DORSEY, Face=0x84, #72, 25, 38, 38, 63, 31, 56 ,[32, 3 ]
+NT, dontari POE, Face=0xd3, #92, 38, 31, 38, 50, 13, 44 ,[23, 1 ]
+LE, tyson JACKSON, Face=0xbe, #94, 31, 38, 38, 63, 25, 50 ,[32, 3 ]
+ROLB, tamba HALI, Face=0xcd, #91, 38, 50, 63, 69, 25, 75 ,[45, 8 ]
+RILB, derrick JOHNSON, Face=0x9b, #56, 38, 50, 56, 69, 38, 69 ,[46, 13 ]
+LILB, jovan BELCHER, Face=0x8f, #59, 25, 38, 38, 44, 19, 44 ,[12, 6 ]
+LOLB, justin HOUSTON, Face=0xba, #50, 31, 44, 50, 50, 19, 44 ,[25, 6 ]
+RCB, stanford ROUTT, Face=0xcd, #26, 38, 50, 63, 50, 50, 63 ,[6, 50 ]
+LCB, brandon FLOWERS, Face=0x8e, #24, 38, 50, 63, 56, 63, 63 ,[7, 63 ]
+FS, kendrick LEWIS, Face=0xb3, #23, 25, 31, 44, 44, 44, 44 ,[10, 44 ]
+SS, eric BERRY, Face=0xc0, #29, 38, 44, 56, 69, 56, 56 ,[16, 56 ]
+K, ryan SUCCOP, Face=0x9, #6, 56, 81, 81, 31, 50, 25 ,[6 ]
+P, dustin COLQUITT, Face=0x40, #2, 25, 56, 44, 31, 63, 69 ,[9 ]
+KR, RB3
+PR, RB3
+
+TEAM = raiders SimData=0x722, OFFENSIVE_FORMATION = 2RB_2WR_1TE
+PLAYBOOK R5624, P2437 
+QB1, carson PALMER, Face=0x34, #3, 25, 69, 6, 13, 69, 63, 44, 50 ,[1, 9, 3 ]
+QB2, matt LEINART, Face=0x3, #7, 25, 69, 13, 13, 44, 56, 38, 44 ,[3, 5, 3 ]
+RB1, darren MCFADDEN, Face=0x8f, #20, 38, 69, 56, 31, 50, 31 ,[10, 3, 11, 4 ]
+RB2, marcel REECE, Face=0xd0, #45, 38, 69, 44, 38, 50, 63 ,[6, 8, 6, 9 ]
+RB3, mike GOODSON, Face=0xca, #25, 38, 69, 38, 31, 50, 44 ,[5, 5, 10, 5 ]
+RB4, taiwan JONES, Face=0x86, #22, 38, 69, 38, 19, 38, 25 ,[4, 2, 13, 2 ]
+WR1, d. heyward BEY, Face=0xd0, #85, 44, 69, 63, 13, 56, 44 ,[4, 7, 8, 7 ]
+WR2, denarius MOORE, Face=0x9e, #17, 44, 69, 56, 13, 50, 50 ,[4, 7, 8, 7 ]
+WR3, jacoby FORD, Face=0xcb, #12, 44, 69, 56, 13, 50, 19 ,[8, 1, 14, 1 ]
+WR4, juron CRINER, Face=0xa9, #84, 44, 69, 31, 13, 50, 50 ,[6, 4, 11, 4 ]
+TE1, brandon MYERS, Face=0x35, #83, 25, 69, 25, 38, 50, 31 ,[7, 2, 13, 2 ]
+TE2, david AUSBERRY, Face=0xad, #86, 25, 69, 25, 25, 50, 31 ,[7, 2, 13, 2 ]
+C, s. WISNIEWSKI, Face=0x52, #61, 25, 69, 31, 44 
+LG, cooper CARLISLE, Face=0x49, #66, 25, 69, 25, 44 
+RG, mike BRISIEL, Face=0x32, #65, 25, 31, 25, 50 
+LT, jared VELDHEER, Face=0x2a, #68, 25, 69, 31, 63 
+RT, khalif BARNES, Face=0xb4, #69, 25, 69, 31, 38 
+RE, m. SHAUGHNESSY, Face=0x96, #77, 31, 38, 44, 56, 19, 50 ,[30, 3 ]
+NT, richard SEYMOUR, Face=0xba, #92, 38, 44, 50, 69, 25, 75 ,[40, 3 ]
+LE, lamarr HOUSTON, Face=0xcb, #99, 25, 38, 44, 63, 31, 50 ,[35, 4 ]
+ROLB, miles BURRIS, Face=0x3a, #56, 25, 31, 38, 50, 19, 44 ,[10, 8 ]
+RILB, rolando MCCLAIN, Face=0xb0, #55, 31, 44, 56, 63, 25, 56 ,[35, 10 ]
+LILB, tommy KELLY, Face=0xaf, #93, 38, 44, 50, 56, 31, 63 ,[38, 13 ]
+LOLB, phillip WHEELER, Face=0xd1, #52, 31, 44, 50, 56, 19, 63 ,[30, 8 ]
+RCB, ronald BARTELL, Face=0xc0, #21, 25, 31, 44, 44, 44, 50 ,[6, 55 ]
+LCB, shawntae SPENCER, Face=0xcd, #36, 25, 31, 19, 38, 38, 38 ,[5, 48 ]
+FS, michael HUFF, Face=0xcd, #24, 25, 38, 44, 38, 44, 50 ,[10, 55 ]
+SS, tyvon BRANCH, Face=0xcb, #33, 38, 50, 63, 69, 38, 56 ,[17, 48 ]
+K, s. JANIKOWSKI, Face=0x3e, #11, 56, 81, 81, 31, 81, 81 ,[12 ]
+P, shane LECHLER, Face=0x49, #9, 25, 56, 44, 31, 75, 81 ,[11 ]
+KR, WR3
+PR, WR3
+
+TEAM = chargers SimData=0xc62, OFFENSIVE_FORMATION = 2RB_2WR_1TE
+PLAYBOOK R5125, P2537 
+QB1, philip RIVERS, Face=0x21, #17, 25, 69, 13, 13, 56, 63, 63, 56 ,[3, 11, 3 ]
+QB2, c. WHITEHURST, Face=0x5, #6, 25, 69, 13, 13, 38, 44, 31, 38 ,[3, 3, 3 ]
+RB1, ryan MATHEWS, Face=0x84, #24, 44, 69, 50, 63, 38, 50 ,[8, 6, 8, 7 ]
+RB2, leron MCCLAIN, Face=0x9c, #33, 38, 69, 31, 88, 50, 44 ,[4, 5, 10, 5 ]
+RB3, ronnie BROWN, Face=0xc0, #30, 38, 69, 31, 63, 56, 19 ,[4, 1, 14, 1 ]
+RB4, curtis BRINKLEY, Face=0x86, #36, 38, 69, 31, 31, 50, 25 ,[3, 2, 13, 2 ]
+WR1, robert MEACHEM, Face=0xb0, #12, 44, 69, 56, 13, 50, 56 ,[4, 9, 6, 9 ]
+WR2, malcom FLOYD, Face=0x8e, #80, 38, 69, 50, 13, 56, 63 ,[3, 9, 6, 9 ]
+WR3, vincent BROWN, Face=0x99, #86, 31, 69, 31, 13, 50, 50 ,[6, 4, 11, 4 ]
+WR4, eddie ROYAL, Face=0x8e, #11, 44, 69, 44, 13, 50, 38 ,[6, 3, 12, 3 ]
+TE1, antonio GATES, Face=0x90, #85, 31, 69, 44, 56, 81, 69 ,[2, 11, 4, 11 ]
+TE2, r. MCMICHAEL, Face=0xc9, #81, 25, 69, 31, 56, 56, 38 ,[6, 4, 11, 4 ]
+C, nick HARDWICK, Face=0x43, #61, 25, 69, 38, 63 
+LG, tyronne GREEN, Face=0x98, #69, 25, 69, 25, 44 
+RG, lewis VASQUEZ, Face=0x3c, #65, 25, 69, 19, 44 
+LT, jared GAITHER, Face=0xaf, #78, 25, 69, 44, 56 
+RT, jeromey CLARY, Face=0x3f, #66, 25, 69, 19, 38 
+RE, vaughn MARTIN, Face=0xbe, #92, 25, 31, 31, 44, 13, 50 ,[23, 2 ]
+NT, antonio GARAY, Face=0xbc, #71, 38, 31, 31, 56, 19, 50 ,[33, 2 ]
+LE, corey LIUGET, Face=0xcd, #94, 25, 31, 38, 44, 19, 38 ,[23, 2 ]
+ROLB, jarret JOHNSON, Face=0x3d, #96, 25, 38, 44, 69, 19, 50 ,[25, 7 ]
+RILB, donald BUTLER, Face=0xd1, #56, 31, 44, 50, 63, 19, 50 ,[35, 7 ]
+LILB, takeo SPIKES, Face=0x9b, #51, 25, 38, 44, 56, 25, 56 ,[22, 9 ]
+LOLB, shaun PHILLIPS, Face=0xcd, #95, 38, 50, 56, 63, 31, 69 ,[52, 12 ]
+RCB, antoine CASON, Face=0xc7, #20, 38, 44, 56, 31, 44, 56 ,[4, 50 ]
+LCB, quentin JAMMER, Face=0xc4, #23, 38, 44, 56, 50, 31, 56 ,[7, 35 ]
+FS, eric WEDDLE, Face=0x21, #32, 38, 50, 63, 50, 75, 63 ,[14, 85 ]
+SS, atari BIGBY, Face=0xbe, #26, 31, 38, 50, 56, 38, 50 ,[16, 43 ]
+K, nate KAEDING, Face=0x11, #10, 56, 81, 81, 31, 56, 56 ,[7 ]
+P, mike SCIFRES, Face=0x2a, #5, 25, 56, 44, 31, 63, 69 ,[9 ]
+KR, WR4
+PR, WR4
+
+TEAM = redskins SimData=0x450, OFFENSIVE_FORMATION = 2RB_2WR_1TE
+PLAYBOOK R7551, P4372 
+QB1, robert GRIFFIN, Face=0x86, #10, 38, 69, 38, 13, 56, 44, 44, 31 ,[10, 7, 0 ]
+QB2, kirk COUSINS, Face=0x1e, #12, 25, 69, 13, 13, 38, 44, 44, 31 ,[3, 6, 3 ]
+RB1, roy HELU, Face=0x8b, #29, 38, 69, 44, 25, 50, 44 ,[6, 5, 10, 5 ]
+RB2, evan ROYSTER, Face=0x8f, #22, 38, 69, 38, 44, 50, 25 ,[5, 2, 13, 2 ]
+RB3, alfred MORRIS, Face=0xc0, #46, 38, 69, 38, 31, 50, 31 ,[5, 3, 12, 3 ]
+RB4, darrel YOUNG, Face=0x8b, #36, 31, 69, 25, 56, 50, 31 ,[2, 3, 12, 3 ]
+WR1, pierre GARCON, Face=0x9a, #88, 44, 69, 56, 13, 50, 56 ,[4, 9, 6, 9 ]
+WR2, santana MOSS, Face=0xcd, #89, 44, 69, 50, 13, 50, 44 ,[5, 5, 10, 5 ]
+WR3, l. HANKERSON, Face=0x8e, #85, 44, 69, 31, 13, 50, 44 ,[7, 3, 12, 3 ]
+WR4, josh MORGAN, Face=0xa4, #15, 38, 69, 31, 13, 50, 50 ,[6, 4, 11, 4 ]
+TE1, fred DAVIS, Face=0x9c, #83, 31, 69, 44, 50, 56, 63 ,[3, 9, 6, 9 ]
+TE2, niles PAUL, Face=0xbd, #84, 25, 69, 31, 25, 50, 6 ,[7, 2, 13, 2 ]
+C, will MONTGOMERY, Face=0xd3, #63, 25, 69, 31, 56 
+LG, k. LICHTENSTEGER, Face=0x35, #78, 25, 69, 31, 50 
+RG, chris CHESTER, Face=0xaf, #66, 25, 69, 25, 50 
+LT, trent WILLIAMS, Face=0xd3, #71, 25, 69, 31, 56 
+RT, tyler POLUMBUS, Face=0x14, #74, 25, 69, 25, 50 
+RE, stephen BOWEN, Face=0x97, #72, 25, 31, 38, 56, 19, 44 ,[31, 2 ]
+NT, barry COFIELD, Face=0xbd, #96, 25, 31, 25, 50, 19, 50 ,[26, 2 ]
+LE, adam CARRIKER, Face=0x18, #94, 25, 31, 38, 50, 19, 44 ,[26, 2 ]
+ROLB, brian ORAKPO, Face=0xb9, #98, 44, 50, 56, 63, 19, 69 ,[51, 7 ]
+RILB, perry RILEY, Face=0xd1, #56, 25, 31, 38, 50, 19, 31 ,[10, 7 ]
+LILB, london FLETCHER, Face=0xb0, #59, 31, 44, 56, 69, 31, 69 ,[39, 12 ]
+LOLB, ryan KERRIGAN, Face=0x8, #91, 31, 50, 50, 56, 25, 56 ,[36, 10 ]
+RCB, josh WILSON, Face=0xc4, #26, 38, 44, 56, 44, 44, 50 ,[6, 51 ]
+LCB, deangelo HALL, Face=0x96, #23, 38, 44, 63, 56, 50, 56 ,[7, 58 ]
+FS, madieu WILLIAMS, Face=0xc9, #41, 25, 31, 44, 25, 38, 50 ,[7, 44 ]
+SS, b. MERIWEATHER, Face=0xd0, #31, 31, 38, 50, 63, 50, 63 ,[16, 58 ]
+K, billy CUNDIFF, Face=0x12, #5, 56, 81, 81, 31, 31, 50 ,[3 ]
+P, sav ROCCA, Face=0x2a, #6, 25, 56, 44, 31, 38, 38 ,[4 ]
+KR, WR2
+PR, WR2
+
+TEAM = giants SimData=0xbb2, OFFENSIVE_FORMATION = 2RB_2WR_1TE
+PLAYBOOK R5238, P2533 
+QB1, eli MANNING, Face=0x40, #10, 25, 69, 13, 13, 56, 75, 69, 75 ,[3, 13, 3 ]
+QB2, david CARR, Face=0x21, #8, 25, 69, 13, 13, 31, 38, 31, 31 ,[3, 3, 3 ]
+RB1, ahmad BRADSHAW, Face=0xd2, #44, 44, 69, 50, 25, 63, 44 ,[8, 5, 9, 6 ]
+RB2, david WILSON, Face=0xca, #22, 44, 69, 44, 25, 50, 25 ,[6, 2, 13, 2 ]
+RB3, henry HYNOSKI, Face=0x2a, #45, 38, 69, 25, 50, 50, 25 ,[2, 2, 13, 2 ]
+RB4, andre BROWN, Face=0x8e, #35, 38, 69, 31, 31, 50, 25 ,[3, 2, 13, 2 ]
+WR1, hakeem NICKS, Face=0x8f, #88, 38, 69, 56, 13, 75, 75 ,[2, 12, 3, 12 ]
+WR2, victor CRUZ, Face=0x8e, #80, 44, 69, 63, 13, 50, 63 ,[2, 11, 4, 11 ]
+WR3, rueben RANDLE, Face=0xcb, #82, 31, 69, 38, 13, 50, 44 ,[6, 4, 11, 4 ]
+WR4, domenik HIXON, Face=0xab, #87, 38, 69, 31, 13, 50, 38 ,[7, 2, 13, 2 ]
+TE1, bear PASCOE, Face=0x24, #86, 25, 69, 25, 38, 50, 38 ,[7, 3, 12, 3 ]
+TE2, m. BENNETT, Face=0xab, #85, 25, 69, 31, 50, 50, 31 ,[7, 3, 12, 3 ]
+C, david BAAS, Face=0x35, #64, 25, 69, 25, 44 
+LG, kevin BOOTHE, Face=0xa8, #77, 25, 69, 25, 38 
+RG, chris SNEE, Face=0x4c, #76, 25, 69, 25, 44 
+LT, will BEATTY, Face=0xb3, #65, 25, 69, 19, 50 
+RT, david DIEHL, Face=0x1d, #66, 25, 69, 25, 38 
+RE, j. pierre PAUL, Face=0xd2, #90, 44, 56, 69, 69, 25, 81 ,[38, 3 ]
+NT, chris CANTY, Face=0x95, #99, 25, 38, 44, 56, 19, 56 ,[29, 2 ]
+LE, justin TUCK, Face=0x96, #91, 31, 44, 50, 69, 19, 81 ,[38, 2 ]
+ROLB, michael BOLEY, Face=0x9a, #59, 31, 44, 50, 56, 13, 44 ,[27, 5 ]
+RILB, chase BLACKBURN, Face=0x32, #93, 25, 31, 38, 44, 19, 44 ,[8, 7 ]
+LILB, m. KIWANUKA, Face=0x9c, #94, 38, 44, 50, 63, 19, 44 ,[36, 7 ]
+LOLB, osi UMENYIORA, Face=0xd3, #72, 38, 50, 56, 56, 13, 44 ,[39, 5 ]
+RCB, p. AMUKAMARA, Face=0x96, #20, 31, 38, 50, 44, 44, 50 ,[5, 49 ]
+LCB, corey WEBSTER, Face=0xa1, #23, 38, 44, 56, 50, 69, 63 ,[6, 77 ]
+FS, antrel ROLLE, Face=0xd1, #26, 31, 44, 56, 63, 31, 50 ,[15, 35 ]
+SS, kenny PHILLIPS, Face=0xc0, #21, 38, 50, 63, 56, 56, 56 ,[14, 63 ]
+K, lawrence TYNES, Face=0x2f, #9, 56, 81, 81, 31, 25, 25 ,[2 ]
+P, s. WEATHERFORD, Face=0x22, #5, 25, 56, 44, 31, 38, 38 ,[4 ]
+KR, WR4
+PR, WR4
+
+TEAM = eagles SimData=0xc80, OFFENSIVE_FORMATION = 1RB_3WR_1TE
+PLAYBOOK R5122, P2582 
+QB1, michael VICK, Face=0x86, #7, 38, 69, 50, 13, 69, 56, 50, 56 ,[14, 10, 0 ]
+QB2, nick FOLES, Face=0x2d, #9, 25, 69, 13, 13, 44, 44, 38, 38 ,[3, 5, 3 ]
+RB1, lesean MCCOY, Face=0x8e, #25, 50, 69, 63, 25, 75, 50 ,[11, 6, 8, 7 ]
+RB2, jason AVANT, Face=0xcd, #81, 38, 69, 38, 13, 50, 56 ,[5, 6, 9, 6 ]
+RB3, dion LEWIS, Face=0x8f, #28, 38, 69, 38, 19, 50, 25 ,[4, 2, 13, 2 ]
+RB4, bryce BROWN, Face=0xc0, #34, 38, 69, 25, 19, 56, 19 ,[1, 1, 15, 0 ]
+WR1, desean JACKSON, Face=0x8e, #10, 44, 69, 69, 13, 63, 56 ,[3, 10, 5, 10 ]
+WR2, jeremy MACLIN, Face=0x8e, #18, 44, 69, 56, 13, 50, 63 ,[3, 10, 5, 10 ]
+WR3, stanley HAVILI, Face=0x35, #39, 38, 69, 25, 38, 50, 19 ,[2, 1, 14, 1 ]
+WR4, riley COOPER, Face=0x19, #14, 38, 69, 31, 13, 50, 50 ,[6, 4, 11, 4 ]
+TE1, brent CELEK, Face=0x1d, #87, 25, 69, 38, 38, 56, 63 ,[4, 8, 7, 8 ]
+TE2, clay HARBOR, Face=0x9d, #82, 25, 69, 25, 44, 50, 31 ,[7, 2, 13, 2 ]
+C, jason KELCE, Face=0x4e, #62, 25, 69, 25, 50 
+LG, evan MATHIS, Face=0x29, #69, 25, 69, 38, 75 
+RG, danny WATKINS, Face=0x2b, #63, 25, 69, 25, 50 
+LT, king DUNLAP, Face=0x81, #65, 25, 69, 31, 50 
+RT, todd HERREMANS, Face=0x1e, #79, 25, 69, 44, 63 
+RE, trent COLE, Face=0x81, #58, 38, 50, 63, 75, 19, 75 ,[44, 2 ]
+NT, derek LANDRI, Face=0x2a, #91, 31, 38, 44, 56, 25, 50 ,[29, 3 ]
+LE, cullen JENKINS, Face=0xcd, #97, 38, 44, 56, 63, 31, 69 ,[35, 4 ]
+ROLB, akeem JORDAN, Face=0x8f, #56, 25, 31, 38, 44, 19, 38 ,[8, 7 ]
+RILB, demeco RYANS, Face=0xcd, #59, 31, 44, 50, 63, 31, 56 ,[34, 11 ]
+LILB, m. KENDRICKS, Face=0x96, #95, 31, 44, 50, 56, 25, 38 ,[30, 9 ]
+LOLB, jason BABIN, Face=0x49, #93, 25, 69, 38, 63, 25, 75 ,[43, 9 ]
+RCB, nnamadi ASOMUGHA, Face=0x96, #24, 44, 56, 63, 50, 63, 69 ,[6, 68 ]
+LCB, d. rodg CROMARTIE, Face=0xb3, #23, 38, 50, 63, 38, 50, 63 ,[5, 54 ]
+FS, nate ALLEN, Face=0xc0, #29, 25, 38, 44, 38, 38, 38 ,[9, 41 ]
+SS, kurt COLEMAN, Face=0x29, #42, 25, 31, 38, 50, 44, 38 ,[12, 47 ]
+K, alex HENERY, Face=0x7, #6, 56, 81, 81, 31, 63, 63 ,[9 ]
+P, chas HENRY, Face=0x8, #8, 25, 56, 44, 31, 31, 31 ,[3 ]
+KR, RB3
+PR, WR1
+
+TEAM = cowboys SimData=0xa80, OFFENSIVE_FORMATION = 2RB_2WR_1TE
+PLAYBOOK R5823, P7478 
+QB1, tony ROMO, Face=0x22, #9, 25, 69, 13, 13, 63, 63, 69, 50 ,[3, 13, 3 ]
+QB2, kyle ORTON, Face=0x5, #18, 25, 69, 13, 13, 44, 56, 44, 38 ,[3, 5, 3 ]
+RB1, demarco MURRAY, Face=0x97, #29, 38, 69, 50, 31, 50, 31 ,[8, 3, 12, 3 ]
+RB2, l. VICKERS, Face=0x96, #47, 44, 69, 31, 63, 50, 31 ,[4, 3, 12, 3 ]
+RB3, felix JONES, Face=0xca, #28, 38, 69, 44, 31, 44, 44 ,[6, 5, 10, 5 ]
+RB4, phillip TANNER, Face=0xbc, #34, 38, 69, 31, 31, 50, 25 ,[3, 2, 13, 2 ]
+WR1, miles AUSTIN, Face=0x29, #19, 38, 69, 50, 13, 50, 75 ,[2, 11, 4, 11 ]
+WR2, dez BRYANT, Face=0x86, #88, 44, 69, 56, 13, 63, 63 ,[3, 10, 5, 10 ]
+WR3, k. OGLETREE, Face=0xcb, #85, 44, 69, 31, 13, 50, 50 ,[6, 4, 11, 4 ]
+WR4, dwayne HARRIS, Face=0xb3, #17, 31, 69, 31, 13, 50, 38 ,[8, 1, 14, 1 ]
+TE1, jason WITTEN, Face=0x21, #82, 31, 69, 38, 69, 50, 75 ,[2, 11, 4, 11 ]
+TE2, john PHILLIPS, Face=0x4f, #89, 25, 69, 19, 44, 50, 31 ,[7, 2, 13, 2 ]
+C, phil COSTA, Face=0x30, #67, 25, 69, 19, 44 
+LG, nate LIVINGS, Face=0xcd, #71, 25, 69, 25, 50 
+RG, m. BERNADEAU, Face=0x46, #73, 25, 69, 19, 50 
+LT, doug FREE, Face=0x3a, #68, 25, 69, 25, 56 
+RT, tyron SMITH, Face=0xb5, #77, 25, 69, 38, 63 
+RE, jason HATCHER, Face=0xd3, #97, 38, 31, 38, 56, 25, 38 ,[26, 3 ]
+NT, jay RATLIFF, Face=0xb1, #90, 31, 44, 44, 63, 19, 75 ,[31, 2 ]
+LE, kenyon COLEMAN, Face=0xcd, #99, 25, 31, 38, 56, 19, 44 ,[26, 2 ]
+ROLB, demarcus WARE, Face=0xd2, #94, 44, 56, 69, 75, 19, 81 ,[53, 7 ]
+RILB, sean LEE, Face=0x20, #50, 31, 44, 50, 63, 50, 56 ,[33, 19 ]
+LILB, dan CONNER, Face=0x21, #52, 25, 38, 44, 56, 25, 50 ,[17, 9 ]
+LOLB, anthony SPENCER, Face=0xcd, #93, 38, 44, 50, 63, 19, 56 ,[33, 7 ]
+RCB, brandon CARR, Face=0x96, #39, 38, 44, 56, 56, 56, 50 ,[6, 63 ]
+LCB, morris CLAIBORNE, Face=0xbe, #24, 38, 44, 56, 44, 56, 50 ,[5, 63 ]
+FS, g. SENSABAUGH, Face=0x99, #43, 31, 38, 50, 56, 31, 44 ,[12, 35 ]
+SS, barry CHURCH, Face=0xcd, #42, 31, 38, 50, 56, 38, 50 ,[12, 43 ]
+K, dan BAILEY, Face=0x2a, #5, 56, 81, 81, 31, 50, 50 ,[6 ]
+P, chris JONES, Face=0x22, #6, 25, 56, 44, 31, 44, 69 ,[5 ]
+KR, RB3
+PR, WR2
+
+TEAM = bears SimData=0x8c1, OFFENSIVE_FORMATION = 2RB_2WR_1TE
+PLAYBOOK R8136, P8677 
+QB1, jay CUTLER, Face=0x33, #6, 25, 69, 13, 13, 63, 56, 50, 50 ,[3, 9, 3 ]
+QB2, jason CAMPBELL, Face=0x8b, #2, 25, 69, 13, 13, 50, 56, 44, 50 ,[3, 6, 3 ]
+RB1, michael BUSH, Face=0xcd, #29, 38, 69, 44, 63, 56, 31 ,[7, 3, 12, 3 ]
+RB2, matt FORTE, Face=0x8f, #22, 38, 69, 56, 38, 81, 56 ,[10, 7, 7, 8 ]
+RB3, lorenzo BOOKER, Face=0xd0, #38, 38, 69, 31, 19, 50, 31 ,[2, 3, 12, 3 ]
+RB4, evan RODRIGUEZ, Face=0xad, #88, 38, 69, 25, 31, 50, 31 ,[1, 3, 13, 2 ]
+WR1, brandon MARSHALL, Face=0x8e, #15, 38, 69, 56, 13, 50, 75 ,[2, 12, 3, 12 ]
+WR2, devin HESTER, Face=0xb3, #23, 44, 69, 63, 13, 50, 19 ,[7, 2, 13, 2 ]
+WR3, earl BENNETT, Face=0xc8, #80, 38, 69, 25, 13, 50, 50 ,[7, 3, 12, 3 ]
+WR4, alshon JEFFERY, Face=0xd2, #17, 31, 69, 38, 13, 50, 50 ,[6, 5, 10, 5 ]
+TE1, kellen DAVIS, Face=0xcb, #87, 25, 69, 25, 44, 50, 31 ,[7, 2, 13, 2 ]
+TE2, matt SPAETH, Face=0x1d, #89, 25, 69, 19, 44, 50, 31 ,[7, 2, 13, 2 ]
+C, roberto GARZA, Face=0x45, #63, 25, 69, 25, 38 
+LG, chris SPENCER, Face=0xd1, #67, 25, 69, 31, 38 
+RG, lance LOUIS, Face=0xbe, #60, 25, 69, 19, 44 
+LT, jmarcus WEBB, Face=0xbf, #73, 25, 69, 19, 44 
+RT, gabe CARIMI, Face=0x48, #72, 25, 69, 25, 50 
+RE, henry MELTON, Face=0x8f, #69, 31, 38, 44, 50, 19, 44 ,[25, 2 ]
+NT, matt TOEAINA, Face=0xb1, #75, 25, 31, 38, 44, 19, 50 ,[21, 2 ]
+LE, israel IDONIJE, Face=0xbc, #71, 25, 31, 44, 56, 19, 50 ,[30, 2 ]
+ROLB, julius PEPPERS, Face=0xca, #90, 38, 50, 56, 69, 31, 81 ,[48, 11 ]
+RILB, lance BRIGGS, Face=0xd3, #55, 38, 44, 50, 63, 19, 69 ,[38, 7 ]
+LILB, brian URLACHER, Face=0x3c, #54, 38, 50, 56, 69, 44, 75 ,[51, 16 ]
+LOLB, nick ROACH, Face=0x96, #53, 25, 31, 31, 38, 19, 31 ,[5, 7 ]
+RCB, charles TILLMAN, Face=0xb3, #33, 38, 44, 56, 63, 56, 56 ,[8, 62 ]
+LCB, tim JENNINGS, Face=0xbd, #26, 31, 38, 50, 56, 50, 50 ,[7, 55 ]
+FS, chris CONTE, Face=0x22, #47, 25, 31, 44, 38, 38, 38 ,[10, 42 ]
+SS, major WRIGHT, Face=0xcb, #27, 31, 38, 50, 50, 44, 44 ,[13, 48 ]
+K, robbie GOULD, Face=0x11, #9, 56, 81, 81, 31, 75, 75 ,[11 ]
+P, adam PODLESH, Face=0x36, #8, 25, 56, 44, 31, 31, 31 ,[3 ]
+KR, WR2
+PR, WR2
+
+TEAM = lions SimData=0xd42, OFFENSIVE_FORMATION = 1RB_3WR_1TE
+PLAYBOOK R5618, P2367 
+QB1, matthew STAFFORD, Face=0x20, #9, 25, 69, 13, 13, 75, 63, 63, 56 ,[3, 13, 3 ]
+QB2, shaun HILL, Face=0x26, #14, 25, 69, 13, 13, 38, 50, 44, 38 ,[3, 6, 3 ]
+RB1, kevin SMITH, Face=0xcd, #30, 38, 69, 38, 31, 50, 31 ,[5, 3, 12, 3 ]
+RB2, titus YOUNG, Face=0xb3, #16, 38, 69, 44, 13, 50, 56 ,[6, 7, 8, 7 ]
+RB3, k. WILLIAMS, Face=0x98, #34, 38, 69, 25, 31, 50, 25 ,[1, 2, 14, 1 ]
+RB4, m. LESHOURE, Face=0x93, #25, 38, 69, 31, 25, 50, 25 ,[2, 2, 13, 2 ]
+WR1, calvin JOHNSON, Face=0xcd, #81, 44, 69, 63, 13, 81, 81 ,[0, 15, 0, 6 ]
+WR2, nate BURLESON, Face=0x99, #13, 31, 69, 38, 13, 50, 63 ,[4, 7, 8, 7 ]
+WR3, javid BEST, Face=0xcb, #44, 38, 69, 44, 19, 50, 38 ,[6, 3, 12, 3 ]
+WR4, ryan BROYLES, Face=0x96, #84, 31, 69, 31, 13, 50, 50 ,[6, 4, 11, 4 ]
+TE1, b. PETTIGREW, Face=0xcd, #87, 25, 69, 31, 56, 56, 63 ,[4, 8, 7, 8 ]
+TE2, tony SCHEFFLER, Face=0x1e, #85, 25, 69, 31, 44, 50, 44 ,[6, 5, 10, 5 ]
+C, dominic RAIOLA, Face=0x2f, #51, 25, 69, 19, 44 
+LG, rob SIMS, Face=0xb2, #67, 25, 69, 31, 56 
+RG, stephen PETERMAN, Face=0x1e, #66, 25, 69, 38, 50 
+LT, jeff BACKUS, Face=0x35, #76, 25, 69, 25, 50 
+RT, gosder CHERILUS, Face=0xbc, #77, 25, 69, 25, 44 
+RE, k. vanden BOSH, Face=0x3d, #93, 31, 44, 50, 63, 25, 50 ,[34, 3 ]
+NT, corey WILLIAMS, Face=0x8f, #99, 25, 38, 38, 56, 19, 50 ,[29, 2 ]
+LE, ndamukong SUH, Face=0xd0, #90, 38, 44, 56, 69, 19, 75 ,[38, 2 ]
+ROLB, deandre LEVY, Face=0x8e, #54, 31, 44, 50, 44, 19, 50 ,[25, 7 ]
+RILB, stephen TULLOCH, Face=0xd0, #55, 38, 44, 56, 63, 31, 69 ,[40, 12 ]
+LILB, justin DURANT, Face=0x96, #57, 25, 38, 44, 50, 25, 50 ,[17, 9 ]
+LOLB, cliff AVRIL, Face=0xd1, #92, 38, 50, 56, 56, 31, 50 ,[42, 12 ]
+RCB, dwight BENTLEY, Face=0x8f, #28, 31, 38, 50, 38, 44, 44 ,[5, 50 ]
+LCB, chris HOUSTON, Face=0xbe, #23, 38, 50, 63, 50, 50, 50 ,[6, 57 ]
+FS, louis DELMAS, Face=0xb3, #26, 31, 38, 50, 50, 44, 50 ,[12, 50 ]
+SS, amari SPIEVEY, Face=0x99, #42, 25, 31, 38, 31, 44, 44 ,[8, 50 ]
+K, jason HANSON, Face=0x3f, #4, 56, 81, 81, 31, 44, 56 ,[5 ]
+P, ryan DONAHUE, Face=0x2e, #6, 25, 56, 44, 31, 44, 38 ,[5 ]
+KR, RB2
+PR, RB2
+
+TEAM = packers SimData=0xe83, OFFENSIVE_FORMATION = 1RB_3WR_1TE
+PLAYBOOK R5323, P2432 
+QB1, aaron RODGERS, Face=0x6, #12, 25, 69, 19, 13, 56, 69, 81, 69 ,[4, 15, 2 ]
+QB2, graham HARRELL, Face=0x20, #6, 25, 69, 13, 13, 44, 56, 38, 44 ,[3, 5, 3 ]
+RB1, cedric BENSON, Face=0x96, #32, 38, 69, 44, 69, 38, 25 ,[6, 2, 13, 2 ]
+RB2, james JONES, Face=0xcb, #89, 38, 69, 50, 13, 50, 44 ,[7, 5, 9, 6 ]
+RB3, alex GREEN, Face=0x86, #20, 38, 69, 38, 25, 50, 19 ,[4, 1, 14, 1 ]
+RB4, james STARKS, Face=0xd0, #44, 38, 69, 38, 38, 50, 25 ,[5, 2, 13, 2 ]
+WR1, greg JENNINGS, Face=0x86, #85, 44, 69, 56, 13, 50, 75 ,[1, 12, 3, 12 ]
+WR2, jordy NELSON, Face=0x2b, #87, 38, 69, 50, 13, 50, 75 ,[2, 11, 4, 11 ]
+WR3, john KUHN, Face=0x29, #30, 38, 69, 31, 88, 50, 38 ,[7, 2, 13, 2 ]
+WR4, randall COBB, Face=0x85, #18, 44, 69, 56, 13, 50, 38 ,[6, 5, 10, 5 ]
+TE1, j. FINLEY, Face=0x96, #88, 38, 69, 44, 31, 50, 44 ,[5, 6, 9, 6 ]
+TE2, donald DRIVER, Face=0xcb, #80, 38, 69, 31, 13, 50, 56 ,[5, 6, 9, 6 ]
+C, jeff SATURDAY, Face=0x35, #63, 25, 69, 31, 69 
+LG, t.j. LANG, Face=0x2a, #70, 25, 69, 31, 56 
+RG, josh SITTON, Face=0x30, #71, 25, 69, 38, 69 
+LT, m. NEWHOUSE, Face=0x88, #74, 25, 69, 31, 44 
+RT, bryan BULAGA, Face=0x2a, #75, 25, 69, 44, 63 
+RE, c.j. WILSON, Face=0x9f, #98, 25, 31, 19, 44, 13, 31 ,[24, 1 ]
+NT, b.j. RAJI, Face=0x98, #90, 38, 31, 19, 56, 25, 50 ,[34, 3 ]
+LE, ryan PICKETT, Face=0xcd, #79, 31, 31, 44, 50, 19, 56 ,[29, 2 ]
+ROLB, nick PERRY, Face=0x8b, #53, 25, 38, 44, 44, 19, 31 ,[17, 7 ]
+RILB, d.j. SMITH, Face=0xb3, #51, 25, 38, 44, 50, 19, 63 ,[19, 7 ]
+LILB, a.j. HAWK, Face=0x4d, #50, 25, 44, 50, 56, 25, 56 ,[29, 9 ]
+LOLB, clay MATTHEWS, Face=0x4e, #52, 44, 50, 56, 69, 31, 69 ,[61, 11 ]
+RCB, tramon WILLIAMS, Face=0xb3, #38, 38, 44, 56, 38, 44, 63 ,[5, 47 ]
+LCB, jarrett BUSH, Face=0xcd, #24, 25, 31, 44, 44, 38, 63 ,[6, 41 ]
+FS, morgan BURNETT, Face=0xcd, #42, 31, 38, 50, 56, 44, 69 ,[16, 47 ]
+SS, charles WOODSON, Face=0xcd, #21, 38, 44, 56, 56, 75, 63 ,[16, 80 ]
+K, mason CROSBY, Face=0x13, #2, 56, 81, 81, 31, 63, 75 ,[9 ]
+P, tim MASTHAY, Face=0x3, #8, 25, 56, 44, 31, 31, 31 ,[3 ]
+KR, WR4
+PR, WR4
+
+TEAM = vikings SimData=0x351, OFFENSIVE_FORMATION = 2RB_2WR_1TE
+PLAYBOOK R2125, P7478 
+QB1, christian PONDER, Face=0x15, #7, 25, 69, 19, 13, 38, 44, 44, 44 ,[4, 6, 2 ]
+QB2, joe WEBB, Face=0x8e, #14, 25, 69, 25, 13, 31, 38, 25, 25 ,[6, 2, 1 ]
+RB1, adrian PETERSON, Face=0x98, #28, 38, 69, 56, 69, 50, 25 ,[10, 2, 12, 3 ]
+RB2, toby GERHART, Face=0x4f, #32, 31, 69, 38, 69, 50, 31 ,[6, 3, 12, 3 ]
+RB3, jerome FELTON, Face=0x30, #42, 38, 69, 25, 50, 50, 25 ,[2, 2, 13, 2 ]
+RB4, matt ASIATA, Face=0xcb, #48, 31, 69, 31, 38, 50, 25 ,[3, 2, 13, 2 ]
+WR1, percy HARVIN, Face=0x8e, #12, 50, 69, 63, 38, 63, 63 ,[2, 11, 4, 11 ]
+WR2, jerome SIMPSON, Face=0x9c, #81, 44, 69, 50, 13, 50, 44 ,[5, 5, 10, 5 ]
+WR3, michael JENKINS, Face=0xb3, #84, 38, 69, 31, 13, 50, 44 ,[7, 3, 12, 3 ]
+WR4, jarius WRIGHT, Face=0x9f, #17, 38, 69, 31, 13, 50, 38 ,[7, 2, 13, 2 ]
+TE1, kyle RUDOLPH, Face=0x19, #82, 25, 69, 38, 44, 50, 50 ,[5, 7, 8, 7 ]
+TE2, john CARLSON, Face=0x3, #89, 25, 69, 25, 56, 50, 38 ,[6, 4, 11, 4 ]
+C, john SULLIVAN, Face=0x2a, #65, 25, 69, 31, 63 
+LG, charlie JOHNSON, Face=0xce, #74, 25, 69, 25, 38 
+RG, brandon FUSCO, Face=0x1c, #63, 25, 69, 25, 44 
+LT, matt KALIL, Face=0x49, #75, 25, 69, 31, 56 
+RT, phil LOADHOLT, Face=0xbe, #71, 25, 69, 38, 50 
+RE, jared ALLEN, Face=0x4f, #69, 44, 56, 63, 75, 31, 81 ,[49, 5 ]
+NT, letroy GUION, Face=0xcf, #98, 25, 31, 38, 44, 19, 31 ,[23, 3 ]
+LE, brian ROBISON, Face=0x48, #96, 31, 44, 50, 56, 19, 63 ,[33, 3 ]
+ROLB, erin HENDERSON, Face=0x96, #50, 25, 38, 44, 63, 19, 38 ,[23, 9 ]
+RILB, jasper BRINKLEY, Face=0xbf, #54, 25, 31, 31, 44, 19, 63 ,[7, 9 ]
+LILB, kevin WILLIAMS, Face=0xb2, #93, 31, 44, 50, 69, 19, 75 ,[37, 9 ]
+LOLB, chad GREENWAY, Face=0x1e, #52, 38, 50, 56, 63, 13, 63 ,[47, 6 ]
+RCB, chris COOK, Face=0x8e, #20, 31, 38, 50, 38, 38, 44 ,[5, 51 ]
+LCB, antoine WINFIELD, Face=0xc9, #26, 38, 44, 38, 56, 38, 63 ,[8, 51 ]
+FS, harrison SMITH, Face=0x22, #22, 38, 44, 50, 50, 44, 50 ,[14, 59 ]
+SS, mistral RAYMOND, Face=0xd0, #41, 25, 31, 44, 38, 38, 44 ,[11, 51 ]
+K, blair WALSH, Face=0x28, #3, 56, 81, 81, 31, 38, 38 ,[4 ]
+P, chris KLUWE, Face=0x10, #5, 25, 56, 44, 31, 38, 38 ,[4 ]
+KR, WR1
+PR, WR1
+
+TEAM = buccaneers SimData=0x440, OFFENSIVE_FORMATION = 2RB_2WR_1TE
+PLAYBOOK R2165, P7573 
+QB1, josh FREEMAN, Face=0x8e, #5, 25, 69, 19, 13, 75, 44, 38, 44 ,[4, 8, 2 ]
+QB2, dan ORLOVSKY, Face=0x43, #6, 25, 69, 19, 13, 31, 31, 44, 25 ,[4, 3, 2 ]
+RB1, doug MARTIN, Face=0xcb, #22, 44, 69, 44, 44, 50, 38 ,[7, 4, 11, 4 ]
+RB2, l. BLOUNT, Face=0x9c, #27, 38, 69, 44, 63, 19, 25 ,[7, 2, 13, 2 ]
+RB3, michael SMITH, Face=0x91, #34, 38, 69, 38, 31, 50, 25 ,[5, 2, 13, 2 ]
+RB4, erik LORIG, Face=0x30, #41, 38, 69, 25, 44, 50, 19 ,[2, 1, 14, 1 ]
+WR1, vincent JACKSON, Face=0x84, #83, 38, 69, 56, 13, 81, 69 ,[2, 11, 4, 11 ]
+WR2, mike WILLIAMS, Face=0x8e, #19, 38, 69, 44, 13, 50, 56 ,[5, 7, 8, 7 ]
+WR3, preston PARKER, Face=0x96, #87, 38, 69, 38, 13, 50, 44 ,[6, 4, 11, 4 ]
+WR4, arrelious BENN, Face=0x86, #17, 38, 69, 31, 13, 50, 44 ,[7, 3, 12, 3 ]
+TE1, dallas CLARK, Face=0x49, #44, 25, 69, 31, 50, 50, 50 ,[5, 6, 9, 6 ]
+TE2, luke STOCKER, Face=0x26, #88, 25, 69, 25, 38, 50, 31 ,[7, 2, 13, 2 ]
+C, jeremy ZUTTAH, Face=0xb9, #76, 25, 69, 25, 50 
+LG, carl NICKS, Face=0xaf, #77, 25, 69, 44, 69 
+RG, ted LARSEN, Face=0x37, #52, 25, 69, 19, 38 
+LT, donald PENN, Face=0x9a, #70, 25, 69, 38, 63 
+RT, jeremy TRUEBLOOD, Face=0x3f, #65, 25, 69, 25, 44 
+RE, adrian CLAYBORN, Face=0xac, #94, 38, 44, 44, 50, 19, 50 ,[35, 2 ]
+NT, roy MILLER, Face=0x9a, #90, 25, 31, 31, 38, 19, 50 ,[22, 2 ]
+LE, m. BENNETT, Face=0x98, #71, 31, 38, 44, 56, 25, 50 ,[41, 3 ]
+ROLB, lavonte DAVID, Face=0x8e, #54, 38, 50, 56, 38, 19, 44 ,[49, 7 ]
+RILB, mason FOSTER, Face=0x97, #59, 25, 31, 38, 38, 19, 31 ,[8, 7 ]
+LILB, gerald MCCOY, Face=0x9a, #93, 25, 38, 44, 50, 19, 50 ,[23, 7 ]
+LOLB, quincy BLACK, Face=0xd3, #58, 31, 38, 44, 38, 19, 31 ,[25, 7 ]
+RCB, eric WRIGHT, Face=0x8f, #21, 25, 38, 44, 44, 56, 44 ,[8, 63 ]
+LCB, aqib TALIB, Face=0x8e, #25, 38, 44, 56, 50, 44, 56 ,[9, 50 ]
+FS, ronde BARBER, Face=0x93, #20, 31, 38, 50, 50, 44, 50 ,[17, 50 ]
+SS, mark BARRON, Face=0x9b, #24, 38, 44, 56, 56, 50, 44 ,[19, 56 ]
+K, connor BARTH, Face=0x49, #10, 56, 81, 81, 31, 63, 69 ,[9 ]
+P, michael KOENEN, Face=0x22, #9, 25, 56, 44, 31, 50, 50 ,[6 ]
+KR, WR3
+PR, WR3
+
+TEAM = saints SimData=0xf31, OFFENSIVE_FORMATION = 2RB_2WR_1TE
+PLAYBOOK R4755, P7527 
+QB1, drew BREES, Face=0xe, #9, 25, 69, 13, 13, 56, 69, 81, 75 ,[3, 15, 3 ]
+QB2, chase DANIEL, Face=0x30, #10, 25, 69, 13, 13, 44, 44, 38, 38 ,[3, 5, 3 ]
+RB1, darren SPROLES, Face=0xd1, #43, 56, 69, 56, 19, 38, 69 ,[9, 9, 5, 10 ]
+RB2, pierre THOMAS, Face=0xd0, #23, 38, 69, 44, 56, 50, 25 ,[7, 2, 13, 2 ]
+RB3, mark INGRAM, Face=0x88, #28, 38, 69, 50, 50, 50, 44 ,[8, 5, 9, 6 ]
+RB4, jed COLLINS, Face=0x23, #45, 38, 69, 25, 94, 50, 38 ,[3, 4, 11, 4 ]
+WR1, marques COLSTON, Face=0xca, #12, 31, 69, 50, 13, 50, 75 ,[2, 11, 4, 11 ]
+WR2, devery HENDERSON, Face=0x8f, #19, 44, 69, 56, 13, 50, 38 ,[6, 5, 10, 5 ]
+WR3, lance MOORE, Face=0x21, #16, 38, 69, 44, 13, 50, 56 ,[5, 7, 8, 7 ]
+WR4, adrian ARRINGTON, Face=0xb0, #87, 44, 69, 38, 13, 50, 44 ,[6, 4, 11, 4 ]
+TE1, jimmy GRAHAM, Face=0x3f, #80, 38, 69, 50, 44, 50, 75 ,[2, 12, 3, 12 ]
+TE2, david THOMAS, Face=0x32, #85, 25, 69, 19, 56, 50, 31 ,[7, 2, 13, 2 ]
+C, b. de la PUENTE, Face=0x30, #60, 25, 69, 31, 50 
+LG, ben GRUBBS, Face=0xcd, #66, 25, 69, 31, 56 
+RG, jahri EVANS, Face=0xa5, #73, 25, 69, 44, 69 
+LT, jermon BUSHROD, Face=0x9d, #74, 25, 69, 31, 56 
+RT, charles BROWN, Face=0xc5, #71, 25, 69, 44, 50 
+RE, will SMITH, Face=0xd2, #91, 31, 38, 44, 44, 19, 63 ,[23, 2 ]
+NT, b. BUNKLEY, Face=0xd0, #77, 38, 31, 19, 63, 19, 63 ,[39, 2 ]
+LE, cameron JORDAN, Face=0xbc, #94, 25, 31, 38, 56, 19, 44 ,[33, 2 ]
+ROLB, d. HAWTHORNE, Face=0xb5, #57, 31, 44, 50, 63, 19, 63 ,[35, 8 ]
+RILB, sedrick ELLIS, Face=0xbc, #98, 31, 38, 44, 50, 19, 50 ,[24, 8 ]
+LILB, curtis LOFTON, Face=0xd2, #50, 31, 44, 56, 69, 25, 69 ,[40, 10 ]
+LOLB, scott SHANLE, Face=0x3f, #58, 25, 31, 44, 50, 19, 31 ,[13, 8 ]
+RCB, patrick ROBINSON, Face=0x8f, #21, 38, 44, 56, 50, 56, 50 ,[7, 69 ]
+LCB, jabari GREER, Face=0x8f, #33, 38, 44, 56, 50, 44, 63 ,[7, 54 ]
+FS, malcolm JENKINS, Face=0xbd, #27, 31, 38, 50, 50, 44, 50 ,[14, 54 ]
+SS, roman HARPER, Face=0xc4, #41, 31, 44, 50, 69, 31, 50 ,[19, 38 ]
+K, garrett HARTLEY, Face=0x3, #5, 56, 81, 81, 31, 44, 44 ,[5 ]
+P, thomas MORSTEAD, Face=0x21, #6, 25, 56, 44, 31, 50, 50 ,[6 ]
+KR, RB1
+PR, RB1
+
+TEAM = falcons SimData=0x972, OFFENSIVE_FORMATION = 2RB_2WR_1TE
+PLAYBOOK R5147, P2535 
+QB1, matt RYAN, Face=0x21, #2, 25, 69, 13, 13, 63, 56, 69, 50 ,[3, 13, 3 ]
+QB2, luke MCCOWN, Face=0x42, #12, 25, 69, 6, 13, 44, 44, 38, 25 ,[1, 5, 3 ]
+RB1, michael TURNER, Face=0xb8, #33, 38, 69, 50, 75, 50, 25 ,[9, 2, 12, 3 ]
+RB2, jacquizz RODGERS, Face=0x86, #32, 38, 69, 38, 31, 50, 31 ,[5, 3, 12, 3 ]
+RB3, jason SNELLING, Face=0x87, #44, 44, 69, 25, 63, 50, 38 ,[2, 4, 11, 4 ]
+RB4, lousaka POLITE, Face=0xd2, #42, 44, 69, 25, 69, 50, 19 ,[2, 1, 14, 1 ]
+WR1, roddy WHITE, Face=0xcb, #84, 38, 69, 50, 13, 75, 75 ,[2, 11, 4, 11 ]
+WR2, julio JONES, Face=0x86, #11, 44, 69, 56, 13, 50, 69 ,[2, 11, 4, 11 ]
+WR3, harry DOUGLAS, Face=0x85, #83, 44, 69, 38, 13, 50, 50 ,[6, 5, 10, 5 ]
+WR4, kevin CONE, Face=0x9f, #82, 31, 69, 19, 13, 50, 31 ,[8, 14, 0, 14 ]
+TE1, tony GONZALEZ, Face=0x1e, #88, 31, 69, 38, 63, 69, 69 ,[3, 10, 5, 10 ]
+TE2, michael PALMER, Face=0x42, #81, 25, 69, 19, 50, 50, 31 ,[7, 2, 13, 2 ]
+C, todd MCCLURE, Face=0xc, #62, 25, 69, 25, 56 
+LG, justin BLALOCK, Face=0xcd, #63, 25, 69, 31, 50 
+RG, peter KONZ, Face=0x35, #66, 25, 69, 25, 50 
+LT, sam BAKER, Face=0x35, #72, 25, 69, 19, 44 
+RT, tyson CLABO, Face=0x2f, #77, 25, 69, 38, 63 
+RE, john ABRAHAM, Face=0x93, #55, 38, 50, 56, 69, 31, 75 ,[46, 3 ]
+NT, peria JERRY, Face=0xc0, #94, 25, 31, 31, 50, 25, 50 ,[29, 3 ]
+LE, ray EDWARDS, Face=0xc1, #93, 31, 44, 50, 56, 19, 56 ,[34, 2 ]
+ROLB, s. WEATHERSPOON, Face=0xcb, #56, 38, 44, 56, 63, 19, 63 ,[45, 6 ]
+RILB, akeem DENT, Face=0xd2, #52, 25, 31, 38, 38, 19, 69 ,[7, 6 ]
+LILB, j. BABINEAUX, Face=0xa4, #95, 31, 44, 50, 50, 19, 63 ,[32, 6 ]
+LOLB, stephen NICHOLAS, Face=0xbe, #54, 25, 38, 44, 44, 19, 44 ,[17, 6 ]
+RCB, asante SAMUEL, Face=0xb3, #22, 38, 50, 63, 38, 63, 63 ,[6, 63 ]
+LCB, brent GRIMES, Face=0xd0, #20, 38, 50, 56, 50, 63, 56 ,[7, 63 ]
+FS, thomas DECOUD, Face=0xab, #28, 31, 38, 50, 63, 44, 50 ,[18, 44 ]
+SS, william MOORE, Face=0xcb, #25, 38, 44, 56, 44, 50, 50 ,[13, 50 ]
+K, matt BRYANT, Face=0x3f, #3, 56, 81, 81, 31, 63, 56 ,[9 ]
+P, matt BOSHER, Face=0x52, #5, 25, 56, 44, 31, 38, 38 ,[4 ]
+KR, WR3
+PR, WR3
+
+TEAM = panthers SimData=0x862, OFFENSIVE_FORMATION = 2RB_2WR_1TE
+PLAYBOOK R2162, P7383 
+QB1, cam NEWTON, Face=0x8c, #1, 38, 69, 44, 13, 50, 56, 44, 50 ,[12, 7, 0 ]
+QB2, derek ANDERSON, Face=0x29, #3, 31, 69, 6, 13, 44, 44, 31, 25 ,[1, 4, 1 ]
+RB1, d. WILLIAMS, Face=0xb3, #34, 38, 69, 56, 38, 50, 25 ,[10, 2, 12, 3 ]
+RB2, mike TOLBERT, Face=0xc0, #35, 44, 69, 44, 81, 50, 50 ,[7, 6, 8, 7 ]
+RB3, jonathan STEWART, Face=0x9f, #28, 44, 69, 50, 69, 56, 44 ,[9, 5, 9, 6 ]
+RB4, richie BROCKEL, Face=0x2a, #47, 25, 69, 25, 44, 50, 25 ,[2, 2, 13, 2 ]
+WR1, steve SMITH, Face=0xcb, #89, 44, 69, 63, 13, 75, 75 ,[1, 13, 2, 13 ]
+WR2, brandon LAFELL, Face=0x91, #11, 38, 69, 50, 13, 50, 38 ,[6, 4, 11, 4 ]
+WR3, louis MURPHY, Face=0x9f, #83, 38, 69, 31, 13, 50, 38 ,[7, 2, 13, 2 ]
+WR4, kealoha PILARES, Face=0x23, #81, 44, 69, 38, 13, 50, 19 ,[8, 15, 15, 15 ]
+TE1, greg OLSEN, Face=0x16, #88, 31, 69, 44, 50, 50, 56 ,[4, 8, 7, 8 ]
+TE2, gary BARNIDGE, Face=0x4e, #82, 25, 69, 31, 38, 50, 38 ,[6, 4, 11, 4 ]
+C, ryan KALIL, Face=0x3c, #67, 25, 69, 38, 69 
+LG, amini SILATOLU, Face=0xa6, #61, 25, 69, 19, 44 
+RG, g. HANGARTNER, Face=0x30, #63, 25, 69, 25, 50 
+LT, jordan GROSS, Face=0x1f, #69, 25, 69, 31, 69 
+RT, byron BELL, Face=0xbe, #77, 25, 69, 25, 44 
+RE, charles JOHNSON, Face=0x8f, #95, 38, 44, 56, 63, 19, 75 ,[39, 2 ]
+NT, ron EDWARDS, Face=0xbe, #96, 25, 31, 19, 50, 19, 19 ,[28, 2 ]
+LE, greg HARDY, Face=0xd1, #76, 25, 38, 38, 50, 19, 44 ,[28, 2 ]
+ROLB, luke KUECHLY, Face=0x21, #59, 31, 44, 50, 56, 25, 50 ,[34, 10 ]
+RILB, jon BEASON, Face=0xcd, #52, 31, 44, 50, 63, 31, 81 ,[38, 12 ]
+LILB, dwan EDWARDS, Face=0xa6, #92, 25, 31, 19, 44, 13, 31 ,[3, 5 ]
+LOLB, james ANDERSON, Face=0xd2, #50, 38, 50, 50, 50, 25, 63 ,[44, 10 ]
+RCB, c. MUNNERLYN, Face=0xca, #41, 25, 31, 44, 50, 38, 38 ,[7, 46 ]
+LCB, chris GAMBLE, Face=0x9b, #20, 38, 50, 63, 63, 56, 63 ,[9, 67 ]
+FS, sherrod MARTIN, Face=0xb3, #23, 31, 38, 50, 38, 50, 38 ,[11, 60 ]
+SS, charles GODFREY, Face=0xbe, #30, 25, 38, 44, 50, 31, 50 ,[14, 37 ]
+K, justin MEDLOCK, Face=0xb5, #6, 56, 81, 81, 31, 44, 50 ,[5 ]
+P, brad NORTMAN, Face=0x36, #8, 25, 56, 44, 38, 38, 38 ,[4 ]
+KR, WR4
+PR, WR4
+
+TEAM = 49ers SimData=0x6f1, OFFENSIVE_FORMATION = 2RB_2WR_1TE
+PLAYBOOK R8166, P8873 
+QB1, alex SMITH, Face=0x10, #11, 25, 69, 19, 13, 75, 44, 38, 44 ,[4, 8, 2 ]
+QB2, colin KAEPERNICK, Face=0x1a, #7, 25, 69, 13, 13, 38, 38, 38, 25 ,[3, 5, 3 ]
+RB1, brandon JACOBS, Face=0xca, #45, 31, 69, 31, 81, 56, 19 ,[4, 1, 14, 1 ]
+RB2, frank GORE, Face=0xd2, #21, 38, 69, 50, 75, 50, 25 ,[9, 2, 12, 3 ]
+RB3, kendall HUNTER, Face=0x91, #32, 38, 69, 44, 25, 50, 31 ,[6, 3, 12, 3 ]
+RB4, lamichael JAMES, Face=0xcb, #23, 44, 69, 44, 19, 31, 38 ,[5, 4, 11, 4 ]
+WR1, michael CRABTREE, Face=0x8e, #15, 38, 69, 44, 13, 56, 56 ,[5, 7, 8, 7 ]
+WR2, randy MOSS, Face=0xd0, #84, 44, 69, 56, 13, 50, 44 ,[5, 6, 9, 6 ]
+WR3, mario MANNINGHAM, Face=0xcb, #82, 38, 69, 44, 13, 50, 50 ,[5, 6, 9, 6 ]
+WR4, ted GINN, Face=0xa1, #19, 44, 69, 56, 13, 50, 13 ,[8, 0, 15, 0 ]
+TE1, vernon DAVIS, Face=0x82, #85, 44, 69, 50, 63, 44, 63 ,[3, 10, 5, 10 ]
+TE2, delanie WALKER, Face=0xb1, #46, 25, 69, 31, 50, 50, 44 ,[5, 5, 10, 5 ]
+C, jonathan GOODWIN, Face=0xaf, #59, 25, 69, 19, 50 
+LG, mike IUPATI, Face=0x87, #77, 25, 69, 38, 63 
+RG, alex BOONE, Face=0x35, #75, 25, 69, 25, 50 
+LT, joe STALEY, Face=0x1e, #74, 25, 69, 31, 69 
+RT, anthony DAVIS, Face=0xb8, #76, 25, 69, 44, 44 
+RE, justin SMITH, Face=0x3c, #94, 38, 50, 56, 75, 31, 81 ,[35, 3 ]
+NT, isaac SOPOAGA, Face=0xaf, #90, 25, 31, 31, 50, 19, 50 ,[20, 2 ]
+LE, ray MCDONALD, Face=0xbe, #91, 31, 38, 44, 63, 19, 63 ,[27, 2 ]
+ROLB, aldon SMITH, Face=0x9f, #99, 38, 50, 56, 56, 19, 63 ,[32, 6 ]
+RILB, patrick WILLIS, Face=0x9c, #52, 44, 56, 69, 75, 31, 81 ,[49, 10 ]
+LILB, navorro BOWMAN, Face=0xb5, #53, 38, 50, 63, 69, 19, 63 ,[37, 6 ]
+LOLB, ahmad BROOKS, Face=0xd1, #55, 38, 44, 50, 56, 19, 56 ,[28, 6 ]
+RCB, tarell BROWN, Face=0x96, #25, 38, 44, 56, 31, 50, 50 ,[3, 46 ]
+LCB, carlos ROGERS, Face=0xc4, #22, 38, 50, 63, 44, 75, 63 ,[4, 70 ]
+FS, dashon GOLDSON, Face=0xbe, #38, 38, 44, 56, 44, 69, 50 ,[9, 64 ]
+SS, donte WHITNER, Face=0xa1, #31, 31, 38, 50, 56, 44, 56 ,[11, 41 ]
+K, david AKERS, Face=0x36, #2, 56, 81, 81, 31, 69, 50 ,[10 ]
+P, andy LEE, Face=0x10, #4, 25, 56, 44, 31, 75, 81 ,[11 ]
+KR, WR4
+PR, WR4
+
+TEAM = rams SimData=0x300, OFFENSIVE_FORMATION = 2RB_2WR_1TE
+PLAYBOOK R2125, P7532 
+QB1, sam BRADFORD, Face=0x6, #8, 25, 69, 13, 13, 44, 50, 44, 44 ,[3, 7, 3 ]
+QB2, austin DAVIS, Face=0x18, #9, 25, 69, 13, 13, 38, 44, 31, 25 ,[3, 3, 3 ]
+RB1, steven JACKSON, Face=0xbe, #39, 38, 69, 50, 81, 50, 44 ,[9, 5, 9, 6 ]
+RB2, brit MILLER, Face=0x3a, #49, 38, 69, 25, 44, 50, 25 ,[2, 2, 13, 2 ]
+RB3, daryl RICHARDSON, Face=0xb3, #26, 38, 69, 38, 25, 50, 25 ,[4, 2, 13, 2 ]
+RB4, isaiah PEAD, Face=0xcb, #24, 38, 69, 38, 31, 50, 31 ,[5, 3, 12, 3 ]
+WR1, brandon GIBSON, Face=0x9f, #11, 38, 69, 31, 13, 56, 56 ,[6, 5, 10, 5 ]
+WR2, d. AMENDOLA, Face=0x22, #16, 44, 69, 19, 13, 50, 69 ,[5, 6, 9, 6 ]
+WR3, brian QUICK, Face=0x91, #83, 38, 69, 38, 13, 50, 50 ,[6, 5, 10, 5 ]
+WR4, chris GIVENS, Face=0xab, #13, 38, 69, 44, 13, 50, 44 ,[6, 4, 11, 4 ]
+TE1, lance KENDRICKS, Face=0xa4, #88, 25, 69, 31, 44, 50, 44 ,[6, 5, 10, 5 ]
+TE2, m MULLIGAN, Face=0x4f, #82, 25, 69, 25, 38, 50, 31 ,[7, 2, 13, 2 ]
+C, scott WELLS, Face=0x3d, #63, 25, 69, 31, 69 
+LG, r. WATKINS, Face=0xd3, #67, 25, 69, 25, 38 
+RG, harvey DAHL, Face=0x35, #62, 25, 69, 31, 50 
+LT, rodger SAFFOLD, Face=0xd2, #76, 25, 69, 19, 44 
+RT, barry RICHARDSON, Face=0xbf, #79, 25, 69, 25, 38 
+RE, kendall LANGFORD, Face=0x86, #98, 25, 38, 44, 56, 19, 63 ,[37, 2 ]
+NT, michael BROCKERS, Face=0xab, #90, 25, 31, 38, 50, 19, 44 ,[31, 2 ]
+LE, chris LONG, Face=0x29, #91, 38, 44, 50, 63, 19, 75 ,[43, 2 ]
+ROLB, robert QUINN, Face=0xac, #94, 31, 44, 44, 50, 19, 44 ,[32, 7 ]
+RILB, mario HAGGAN, Face=0xd1, #51, 25, 31, 44, 44, 19, 31 ,[12, 7 ]
+LILB, j. LAURINAITIS, Face=0x3f, #55, 38, 50, 56, 44, 31, 63 ,[50, 11 ]
+LOLB, jo lonn DUNBAR, Face=0x3f, #58, 25, 31, 38, 38, 19, 50 ,[8, 7 ]
+RCB, janoris JENKINS, Face=0xc0, #21, 38, 44, 56, 44, 50, 50 ,[7, 54 ]
+LCB, c. FINNEGAN, Face=0xd1, #31, 44, 56, 63, 63, 63, 63 ,[10, 68 ]
+FS, quintin MIKELL, Face=0xa1, #27, 31, 38, 50, 50, 44, 50 ,[16, 47 ]
+SS, darian STEWART, Face=0xcd, #20, 25, 31, 44, 31, 44, 38 ,[10, 47 ]
+K, greg ZUERLEIN, Face=0x3f, #4, 56, 81, 81, 31, 44, 44 ,[5 ]
+P, johnny HEKKER, Face=0x3a, #6, 25, 56, 44, 31, 56, 63 ,[7 ]
+KR, RB4
+PR, WR2
+
+TEAM = seahawks SimData=0x470, OFFENSIVE_FORMATION = 2RB_2WR_1TE
+PLAYBOOK R7521, P3442 
+QB1, russell WILSON, Face=0x9c, #3, 25, 69, 19, 13, 44, 44, 44, 56 ,[4, 7, 2 ]
+QB2, matt FLYNN, Face=0x20, #15, 25, 69, 13, 13, 44, 56, 44, 44 ,[3, 7, 3 ]
+RB1, marshawn LYNCH, Face=0xbe, #24, 44, 69, 56, 88, 63, 25 ,[11, 2, 12, 3 ]
+RB2, m. ROBINSON, Face=0xca, #26, 38, 69, 25, 50, 50, 38 ,[2, 4, 11, 4 ]
+RB3, robert TURBIN, Face=0xd2, #22, 38, 69, 38, 50, 50, 25 ,[5, 2, 13, 2 ]
+RB4, leon WASHINGTON, Face=0xd0, #33, 38, 69, 38, 31, 50, 38 ,[5, 4, 11, 4 ]
+WR1, sidney RICE, Face=0xb3, #18, 38, 69, 44, 13, 50, 63 ,[4, 8, 7, 8 ]
+WR2, golden TATE, Face=0xc0, #81, 38, 69, 38, 13, 50, 50 ,[6, 5, 10, 5 ]
+WR3, doug BALDWIN, Face=0x92, #89, 44, 69, 50, 13, 50, 31 ,[7, 3, 12, 3 ]
+WR4, braylon EDWARDS, Face=0x91, #17, 31, 69, 44, 13, 50, 50 ,[5, 6, 9, 6 ]
+TE1, zach MILLER, Face=0x1d, #86, 25, 69, 19, 44, 50, 44 ,[6, 4, 11, 4 ]
+TE2, anthony MCCOY, Face=0xcb, #85, 31, 69, 31, 38, 50, 31 ,[7, 3, 12, 3 ]
+C, max UNGER, Face=0x49, #60, 25, 69, 31, 56 
+LG, paul MCQUISTAN, Face=0x15, #67, 25, 69, 25, 50 
+RG, j.r. SWEEZY, Face=0x15, #64, 25, 69, 25, 44 
+LT, russell OKUNG, Face=0x9d, #76, 25, 69, 31, 50 
+RT, b. GIACOMINI, Face=0x51, #68, 25, 69, 25, 44 
+RE, red BRYANT, Face=0xb9, #79, 25, 31, 31, 56, 31, 56 ,[34, 3 ]
+NT, brandon MEBANE, Face=0xbf, #92, 25, 31, 38, 50, 19, 50 ,[29, 2 ]
+LE, jason JONES, Face=0xcd, #90, 25, 31, 44, 50, 19, 50 ,[29, 2 ]
+ROLB, leroy HILL, Face=0xa6, #56, 31, 44, 50, 56, 19, 44 ,[34, 6 ]
+RILB, bobby WAGNER, Face=0xa9, #54, 25, 31, 31, 44, 25, 50 ,[9, 8 ]
+LILB, k.j. WRIGHT, Face=0x95, #50, 25, 38, 44, 50, 19, 38 ,[19, 6 ]
+LOLB, chris CLEMONS, Face=0xc0, #91, 38, 50, 56, 63, 19, 75 ,[50, 6 ]
+RCB, brandon BROWNER, Face=0xcd, #39, 31, 38, 50, 56, 63, 44 ,[8, 59 ]
+LCB, richard SHERMAN, Face=0xcd, #25, 38, 44, 56, 50, 56, 56 ,[7, 52 ]
+FS, earl THOMAS, Face=0xb3, #29, 38, 50, 63, 56, 69, 56 ,[16, 65 ]
+SS, kam CHANCELLOR, Face=0x9b, #31, 38, 44, 56, 63, 50, 50 ,[18, 47 ]
+K, s. HAUSCHKA, Face=0x11, #4, 56, 81, 81, 31, 44, 25 ,[5 ]
+P, jon RYAN, Face=0x9, #9, 25, 56, 44, 31, 56, 56 ,[7 ]
+KR, RB4
+PR, RB4
+
+TEAM = cardinals SimData=0x460, OFFENSIVE_FORMATION = 1RB_3WR_1TE
+PLAYBOOK R2473, P7837 
+QB1, john SKELTON, Face=0x26, #19, 25, 69, 13, 13, 38, 44, 38, 31 ,[3, 3, 2 ]
+QB2, kevin KOLB, Face=0x12, #4, 25, 69, 13, 13, 38, 44, 38, 38 ,[3, 5, 3 ]
+RB1, beanie WELLS, Face=0x8e, #26, 38, 69, 44, 63, 50, 19 ,[7, 1, 14, 1 ]
+RB2, early DOUCET, Face=0x96, #80, 38, 69, 38, 13, 50, 44 ,[4, 5, 10, 5 ]
+RB3, ryan WILLIAMS, Face=0x93, #34, 38, 69, 38, 31, 50, 25 ,[5, 2, 13, 2 ]
+RB4, l.s. HOWLING, Face=0xd2, #36, 38, 69, 31, 19, 50, 38 ,[2, 4, 11, 4 ]
+WR1, larry FITZGERALD, Face=0xbe, #11, 50, 69, 56, 13, 81, 81 ,[1, 14, 1, 14 ]
+WR2, andre ROBERTS, Face=0x8e, #12, 38, 69, 38, 13, 50, 56 ,[5, 6, 9, 6 ]
+WR3, anthony SHERMAN, Face=0x40, #35, 38, 69, 25, 44, 50, 38 ,[8, 1, 14, 1 ]
+WR4, michael FLOYD, Face=0x98, #15, 38, 69, 44, 13, 50, 50 ,[5, 6, 9, 6 ]
+TE1, todd HEAP, Face=0x29, #86, 25, 69, 31, 56, 50, 44 ,[5, 5, 10, 5 ]
+TE2, jeff KING, Face=0x21, #87, 25, 69, 25, 44, 50, 38 ,[6, 3, 12, 3 ]
+C, lyle SENDLEIN, Face=0x35, #63, 25, 69, 19, 50 
+LG, daryn COLLEDGE, Face=0x3c, #71, 25, 69, 25, 44 
+RG, adam SNYDER, Face=0x2f, #68, 25, 69, 25, 38 
+LT, d anthony BATISTE, Face=0xd3, #74, 25, 69, 25, 44 
+RT, bobby MASSIE, Face=0xd3, #70, 25, 69, 19, 38 
+RE, darnell DOCKETT, Face=0xbe, #90, 31, 44, 50, 56, 19, 75 ,[35, 2 ]
+NT, dan WILLIAMS, Face=0x93, #92, 25, 31, 31, 50, 19, 31 ,[29, 2 ]
+LE, calais CAMPBELL, Face=0xab, #93, 31, 44, 50, 63, 44, 63 ,[41, 5 ]
+ROLB, sam ACHO, Face=0xcd, #94, 31, 38, 44, 50, 19, 50 ,[25, 7 ]
+RILB, paris LENON, Face=0xca, #51, 25, 31, 31, 38, 19, 44 ,[5, 7 ]
+LILB, d. WASHINGTON, Face=0x9f, #58, 38, 44, 50, 56, 31, 56 ,[44, 11 ]
+LOLB, o brien SCHOFIELD, Face=0x97, #50, 31, 44, 50, 44, 13, 44 ,[28, 5 ]
+RCB, p. PETERSON, Face=0x9e, #21, 44, 56, 75, 56, 56, 56 ,[8, 60 ]
+LCB, william GAY, Face=0xd1, #23, 25, 38, 44, 44, 44, 50 ,[6, 47 ]
+FS, kerry RHODES, Face=0xcd, #25, 25, 31, 44, 50, 44, 56 ,[15, 47 ]
+SS, adrian WILSON, Face=0x8f, #24, 38, 50, 63, 63, 56, 63 ,[18, 60 ]
+K, jay FEELY, Face=0x2e, #3, 56, 81, 81, 31, 25, 56 ,[2 ]
+P, dave ZASTUDIL, Face=0x28, #9, 25, 56, 44, 31, 38, 38 ,[4 ]
+KR, RB4
+PR, WR2
+
+# AFC ProBowl players
+AFC,QB1,patriots,QB1
+AFC,QB2,chargers,QB1
+AFC,RB1,texans,RB1
+AFC,RB2,ravens,RB2
+AFC,RB3,jaguars,RB1
+AFC,RB4,raiders,RB1
+AFC,WR1,texans,WR1
+AFC,WR2,steelers,WR1
+AFC,WR3,bengals,WR1
+AFC,WR4,patriots,WR1
+AFC,TE1,patriots,TE1
+AFC,TE2,chargers,TE1
+AFC,C,steelers,C
+AFC,LG,patriots,LG
+AFC,RG,ravens,RG
+AFC,LT,browns,LT
+AFC,RT,jets,LT
+AFC,RE,raiders,NT
+AFC,NT,ravens,RE
+AFC,LE,patriots,NT
+AFC,ROLB,chiefs,ROLB
+AFC,RILB,chiefs,RILB
+AFC,LILB,ravens,LILB
+AFC,LOLB,broncos,LOLB
+AFC,RCB,jets,RCB
+AFC,LCB,texans,RCB
+AFC,FS,chargers,FS
+AFC,SS,steelers,SS
+AFC,K,raiders,K
+AFC,P,raiders,P
+
+# NFC ProBowl players
+NFC,QB1,packers,QB1
+NFC,QB2,saints,QB1
+NFC,RB1,eagles,RB1
+NFC,RB2,bears,RB2
+NFC,RB3,vikings,RB1
+NFC,RB4,seahawks,RB1
+NFC,WR1,lions,WR1
+NFC,WR2,cardinals,WR1
+NFC,WR3,packers,WR2
+NFC,WR4,panthers,WR1
+NFC,TE1,saints,TE1
+NFC,TE2,falcons,TE1
+NFC,C,rams,C
+NFC,LG,buccaneers,LG
+NFC,RG,saints,RG
+NFC,LT,49ers,LT
+NFC,RT,saints,LT
+NFC,RE,vikings,RE
+NFC,NT,49ers,RE
+NFC,LE,giants,RE
+NFC,ROLB,cowboys,ROLB
+NFC,RILB,bears,LILB
+NFC,LILB,49ers,RILB
+NFC,LOLB,packers,LOLB
+NFC,RCB,packers,SS
+NFC,LCB,49ers,LCB
+NFC,FS,seahawks,FS
+NFC,SS,cardinals,SS
+NFC,K,49ers,K
+NFC,P,49ers,P
+
+WEEK 1
+giants at cowboys
+bears at colts
+vikings at jaguars
+jets at bills
+texans at dolphins
+titans at patriots
+lions at rams
+saints at redskins
+browns at eagles
+chiefs at falcons
+packers at 49ers
+cardinals at seahawks
+buccaneers at panthers
+broncos at steelers
+ravens at bengals
+raiders at chargers
+
+WEEK 2
+packers at bears
+giants at buccaneers
+panthers at saints
+patriots at cardinals
+colts at vikings
+eagles at ravens
+bills at chiefs
+bengals at browns
+jaguars at texans
+seahawks at cowboys
+rams at redskins
+steelers at jets
+chargers at titans
+dolphins at raiders
+49ers at lions
+falcons at broncos
+
+WEEK 3
+panthers at giants
+cowboys at buccaneers
+bears at rams
+vikings at 49ers
+titans at lions
+redskins at bengals
+saints at chiefs
+dolphins at jets
+browns at bills
+colts at jaguars
+cardinals at eagles
+chargers at falcons
+broncos at texans
+raiders at steelers
+ravens at patriots
+seahawks at packers
+
+WEEK 4
+ravens at browns
+bills at patriots
+texans at titans
+chiefs at chargers
+lions at vikings
+falcons at panthers
+rams at seahawks
+jets at 49ers
+cardinals at dolphins
+broncos at raiders
+jaguars at bengals
+packers at saints
+buccaneers at redskins
+eagles at giants
+cowboys at bears
+
+WEEK 5
+rams at cardinals
+redskins at falcons
+steelers at eagles
+colts at packers
+giants at browns
+vikings at titans
+bengals at dolphins
+chiefs at ravens
+panthers at seahawks
+jaguars at bears
+patriots at broncos
+49ers at bills
+saints at chargers
+jets at texans
+
+WEEK 6
+titans at steelers
+falcons at raiders
+buccaneers at chiefs
+jets at colts
+browns at bengals
+eagles at lions
+dolphins at rams
+ravens at cowboys
+cardinals at bills
+seahawks at patriots
+49ers at giants
+redskins at vikings
+texans at packers
+chargers at broncos
+
+WEEK 7
+49ers at seahawks
+giants at redskins
+vikings at cardinals
+panthers at cowboys
+buccaneers at saints
+rams at packers
+texans at ravens
+colts at browns
+bills at titans
+patriots at jets
+raiders at jaguars
+bengals at steelers
+bears at lions
+
+WEEK 8
+vikings at buccaneers
+packers at jaguars
+jets at dolphins
+browns at chargers
+titans at colts
+rams at patriots
+eagles at falcons
+bears at panthers
+lions at seahawks
+steelers at redskins
+chiefs at raiders
+cowboys at giants
+broncos at saints
+cardinals at 49ers
+
+WEEK 9
+chargers at chiefs
+redskins at panthers
+packers at cardinals
+jaguars at lions
+titans at bears
+bengals at broncos
+browns at ravens
+texans at bills
+colts at dolphins
+seahawks at vikings
+raiders at buccaneers
+giants at steelers
+falcons at cowboys
+saints at eagles
+
+WEEK 10
+jaguars at colts
+panthers at broncos
+buccaneers at chargers
+dolphins at titans
+patriots at bills
+ravens at raiders
+bengals at giants
+saints at falcons
+vikings at lions
+seahawks at jets
+eagles at cowboys
+49ers at rams
+bears at texans
+steelers at chiefs
+
+WEEK 11
+bills at dolphins
+redskins at eagles
+lions at packers
+falcons at cardinals
+panthers at buccaneers
+cowboys at browns
+rams at jets
+patriots at colts
+texans at jaguars
+chiefs at bengals
+raiders at saints
+broncos at chargers
+steelers at ravens
+49ers at bears
+
+WEEK 12
+lions at texans
+cowboys at redskins
+jets at patriots
+bengals at raiders
+browns at steelers
+colts at bills
+jaguars at titans
+chiefs at broncos
+bears at vikings
+buccaneers at falcons
+dolphins at seahawks
+chargers at ravens
+saints at 49ers
+cardinals at rams
+giants at packers
+eagles at panthers
+
+WEEK 13
+falcons at saints
+bears at seahawks
+packers at vikings
+rams at 49ers
+jets at cardinals
+chiefs at panthers
+lions at colts
+bills at jaguars
+dolphins at patriots
+titans at texans
+broncos at buccaneers
+ravens at steelers
+raiders at browns
+chargers at bengals
+cowboys at eagles
+redskins at giants
+
+WEEK 14
+raiders at broncos
+redskins at ravens
+browns at chiefs
+steelers at chargers
+colts at titans
+jaguars at jets
+vikings at bears
+panthers at falcons
+buccaneers at eagles
+bills at rams
+bengals at cowboys
+49ers at dolphins
+giants at saints
+seahawks at cardinals
+packers at lions
+patriots at texans
+
+WEEK 15
+eagles at bengals
+bears at packers
+falcons at giants
+saints at buccaneers
+rams at vikings
+browns at redskins
+dolphins at jaguars
+ravens at broncos
+texans at colts
+cardinals at lions
+chargers at panthers
+bills at seahawks
+cowboys at steelers
+raiders at chiefs
+patriots at 49ers
+titans at jets
+
+WEEK 16
+lions at falcons
+packers at titans
+panthers at raiders
+dolphins at bills
+steelers at bengals
+jaguars at patriots
+chiefs at colts
+cowboys at saints
+eagles at redskins
+buccaneers at rams
+ravens at giants
+texans at vikings
+broncos at browns
+cardinals at bears
+seahawks at 49ers
+jets at chargers
+
+WEEK 17
+bills at jets
+patriots at dolphins
+bengals at ravens
+steelers at browns
+colts at texans
+titans at jaguars
+giants at eagles
+redskins at cowboys
+lions at bears
+vikings at packers
+falcons at buccaneers
+saints at panthers
+broncos at chiefs
+chargers at raiders
+49ers at cardinals
+seahawks at rams
+
